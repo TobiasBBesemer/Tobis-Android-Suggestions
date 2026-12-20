@@ -12,5 +12,5 @@ Hi! I'm Tobi. And that are my suggestions for (your) Android.
 
 # Stores:
 - Komi Store
-  For GitHub
+  (for GitHub)
   https://github.com/komi-store/komi-store
