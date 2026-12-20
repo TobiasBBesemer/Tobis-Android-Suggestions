@@ -1,2 +1,16 @@
 # Tobis-Android-Suggestions
-(My) Tobi's Android-Suggestions
+Hi! I'm Tobi. And that are my suggestions for (your) Android.
+
+# OS:
+- Lineage OS
+
+# File-Manager:
+- Buge Files
+
+# Galleries:
+- Fossify Gallery
+
+# Stores:
+- Komi Store
+  For GitHub
+  https://github.com/komi-store/komi-store
