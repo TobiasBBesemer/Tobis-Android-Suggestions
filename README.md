@@ -10,7 +10,7 @@ Feel free to open an Issue, or start a Discussion ... 😉
   - Samsung ROM
     https://www.
   - Nothing ROM
-  - https://www.
+    https://www.
 - Manufacturer ROM Rooted
   - Samsung
     https://www.
