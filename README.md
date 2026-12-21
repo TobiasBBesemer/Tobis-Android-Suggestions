@@ -8,19 +8,35 @@ Feel free to open an Issue, or start a Discussion ... 😉
 - Lineage OS
   https://github.com/LineageOS
 
+# Rooting & SU
+- Magisk
+  https://www.
+- Sh
+- Dh
+
 # Stores:
 - Komi Store
-  (For GitHub)
+  (For GitHub-Hosted-Apps!)
   https://github.com/komi-store/komi-store
+- ObtainX
+  https://www.
+- Obtainium
+  https://www.
 - F-Droid
-  (For OSS)
+  (For OSS!)
   https://github.com/f-droid/fdroidclient
 - Play Store
+  https://play.google.com/
+- (Samsung) Galaxy Store
+  (Works not only on Samsung-Devices!)
+  Https://www.
+- Nethunter Store
+  (For Hacking!)
   https://www.
 
 # Galleries:
 - (Fossify) Gallery
-  https://www.
+  https://github.com/FossifyOrg/Gallery
 - (Google) Photos
   https://www.
 - F-Stop
@@ -54,9 +70,13 @@ Feel free to open an Issue, or start a Discussion ... 😉
 - VSCodroid
   https://www.
 
+# Hacking:
+- Nethunter
+  https://www.
+
 # Anti-Virus:
 - VirusTotal
   https://www.
 - Kaspersky
-  (Free Standard Edition)
+  (Try the free 'Standard Edition'!)
   https://www.kaspersky.de/downloads/standard
