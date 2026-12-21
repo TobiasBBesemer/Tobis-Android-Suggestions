@@ -4,11 +4,24 @@ Software is sorted in the order you should try them. (More or less by the Spirit
 Patches are welcome! 🤗
 Feel free to open an Issue, or start a Discussion ... 😉
 
-# OS:
+# OSes:
+## ROMs:
+- Manufacturer ROM
+  - Samsung ROM
+    https://www.
+  - Nothing ROM
+  - https://www.
+- Manufacturer ROM Rooted
+  - Samsung
+    https://www.
+  - Nothing
+    https://www.
 - Lineage OS
+  https://www.LineageOS.org
   https://github.com/LineageOS
 
-# Rooting & SU
+# Apps:
+## Rooting & SU
 - Magisk
   (Makes Root!)
   https://www.
@@ -17,13 +30,13 @@ Feel free to open an Issue, or start a Discussion ... 😉
 - Dhizuku
   https://www.
 
-# Launcher:
+## Launcher:
 - (Fossify) Launcher
   https://www.
 - Lawnchair (Launcher)
   https://www.
 
-# Stores:
+## Stores:
 - Komi Store
   (For GitHub-Hosted-Apps!)
   https://github.com/komi-store/komi-store
@@ -43,7 +56,7 @@ Feel free to open an Issue, or start a Discussion ... 😉
   (For Hacking!)
   https://www.
 
-# Galleries:
+## Galleries:
 - (Fossify) Gallery
   https://github.com/FossifyOrg/Gallery
 - (Google) Photos
@@ -51,13 +64,13 @@ Feel free to open an Issue, or start a Discussion ... 😉
 - F-Stop
   https://www.
 
-# Media-Tools:
+## Media-Tools:
 - Image Toolbox
   https://www.
 - FFmpeg Media Encoder
   https://www.
 
-# File-Manager:
+## File-Manager:
 - Buge Files
   https://github.com/BugeStudioTeam/Buge-Files
 - Ghost Commander
@@ -67,7 +80,7 @@ Feel free to open an Issue, or start a Discussion ... 😉
 - Files by Google
   https://www.
 
-# Development:
+## Development:
 - GitHub
   https://www.
 - GSYGithubApp
@@ -79,29 +92,57 @@ Feel free to open an Issue, or start a Discussion ... 😉
 - VSCodroid
   https://www.
 
-# Hacking:
+## Hacking:
 - Nethunter
   (Root needed!)
   https://www.
 
-# Security:
+## Security:
 - AFWall+
   (Root needed!)
   https://www.
 
-# Anti-Virus:
+## Anti-Virus:
 - VirusTotal
   https://www.
 - Kaspersky
   (Try the free 'Standard Edition'!)
   https://www.kaspersky.de/downloads/standard
 
+# Settings:
+## Follow
+- Follow
+- Follow, too
+
+## Follow, 2
+- Follow
+- Follow, 2
+
 # Screenshots of my Desktop:
-- Page 1
+## Page 1
   (Screenshot)
-- Page 2
+  - Folder 1
+    (Screenshot)
+  - Folder 2
+    (Screenshot)
+
+## Page 2
   (Screenshot)
-- Page 3
+  - Folder 1
+    (Screenshot)
+  - Folder 2
+    (Screenshot)
+
+## Page 3
   (Screenshot)
-- Page 4
+  - Folder 1
+    (Screenshot)
+  - Folder 2
+    (Screenshot)
+
+## Page 4
   (Screenshot)
+  - Folder 1
+    (Screenshot)
+  - Folder 2
+    (Screenshot)
