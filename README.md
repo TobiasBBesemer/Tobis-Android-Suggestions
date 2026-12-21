@@ -20,7 +20,7 @@ Feel free to open an Issue, or start a Discussion ... 😉
 # Launcher:
 - (Fossify) Launcher
   https://www.
-- Lawnchair
+- Lawnchair (Launcher)
   https://www.
 
 # Stores:
@@ -97,7 +97,7 @@ Feel free to open an Issue, or start a Discussion ... 😉
   https://www.kaspersky.de/downloads/standard
 
 # Screenshots of my Desktop:
-- Pages 1
+- Page 1
   (Screenshot)
 - Page 2
   (Screenshot)
