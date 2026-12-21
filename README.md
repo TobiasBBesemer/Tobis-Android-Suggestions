@@ -1,6 +1,6 @@
 # Tobis-Android-Suggestions
 Hi! I'm Tobi. And that are my suggestions for (your) Android-System.
-Software is sorted by Spirit. 🙂
+Software is sorted in the order you should try them. (More or less by the Spirit and the Skills you need.) 🙂
 Patches are welcome! 🤗
 Feel free to open an Issue, or start a Discussion ... 😉
 
@@ -40,6 +40,18 @@ Feel free to open an Issue, or start a Discussion ... 😉
 - Total Commander
   https://www.
 - Files by Google
+  https://www.
+
+# Development:
+- GitHub
+  https://www.
+- GSYGithubApp
+  https://www.
+- Gitling
+  https://www.
+- Android Code Studio
+  https://www.
+- VSCodroid
   https://www.
 
 # Anti-Virus:
