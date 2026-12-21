@@ -10,9 +10,18 @@ Feel free to open an Issue, or start a Discussion ... 😉
 
 # Rooting & SU
 - Magisk
+  (Makes Root!)
   https://www.
-- Sh
-- Dh
+- Shizuku
+  https://www.
+- Dhizuku
+  https://www.
+
+# Launcher:
+- (Fossify) Launcher
+  https://www.
+- Lawnchair
+  https://www.
 
 # Stores:
 - Komi Store
@@ -72,6 +81,12 @@ Feel free to open an Issue, or start a Discussion ... 😉
 
 # Hacking:
 - Nethunter
+  (Root needed!)
+  https://www.
+
+# Security:
+- AFWall+
+  (Root needed!)
   https://www.
 
 # Anti-Virus:
@@ -80,3 +95,13 @@ Feel free to open an Issue, or start a Discussion ... 😉
 - Kaspersky
   (Try the free 'Standard Edition'!)
   https://www.kaspersky.de/downloads/standard
+
+# Screenshots of my Desktop:
+- Pages 1
+  (Screenshot)
+- Page 2
+  (Screenshot)
+- Page 3
+  (Screenshot)
+- Page 4
+  (Screenshot)
