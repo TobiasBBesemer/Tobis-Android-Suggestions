@@ -1,6 +1,6 @@
 # Tobis-Android-Suggestions
 Hi! I'm Tobi. And that are my suggestions for (your) Android-System.
-Software is sorted in the order you should try them. (More or less by the Spirit and the Skills you need.) 🙂
+Software is sorted in the order you should try/install them. (More or less by the Spirit and the Skills you need.) 🙂
 Patches are welcome! 🤗
 Feel free to open an Issue, or start a Discussion ... 😉
 
@@ -21,21 +21,6 @@ Feel free to open an Issue, or start a Discussion ... 😉
   https://github.com/LineageOS
 
 # Apps:
-## Rooting & SU
-- Magisk
-  (Makes Root!)
-  https://www.
-- Shizuku
-  https://www.
-- Dhizuku
-  https://www.
-
-## Launcher:
-- (Fossify) Launcher
-  https://www.
-- Lawnchair (Launcher)
-  https://www.
-
 ## Stores:
 - Komi Store
   (For GitHub-Hosted-Apps!)
@@ -54,6 +39,33 @@ Feel free to open an Issue, or start a Discussion ... 😉
   Https://www.
 - Nethunter Store
   (For Hacking!)
+  https://www.
+
+## Rooting & SU
+- Magisk
+  (Makes Root!)
+  https://www.
+- Shizuku
+  https://www.
+- Dhizuku
+  https://www.
+
+## Launcher:
+- (Fossify) Launcher
+  https://www.
+- Lawnchair (Launcher)
+  https://www.
+
+## Phone:
+- (Fossify) Phone
+  https://www.
+- (Google) Phone
+  https://www.
+  
+## Contacts:
+- (Fossify) Contacts
+  https://www.
+- (Google) Contacts
   https://www.
 
 ## Galleries:
