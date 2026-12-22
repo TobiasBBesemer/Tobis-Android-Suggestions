@@ -1,11 +1,14 @@
 # Tobis-Android-Suggestions
-Hi! I'm Tobi. And that are my suggestions for (your) Android-System.
-Software is sorted in the order you should try/install them. (More or less by the Spirit and the Skills you need.) 🙂
+Hi! I'm Tobi. And that are my suggestions for (your) Android-System (Documentation of my System). 😉
+
 Patches are welcome! 🤗
 Feel free to open an Issue, or start a Discussion ... 😉
 
-# OSes:
-## ROMs:
+# Software:
+Software is sorted in the order you should try/install them. (More or less by the Spirit and the Skills you need.) 🙂
+
+## OSes:
+### ROMs:
 - Manufacturer ROM
   - Samsung ROM
     https://www.
@@ -20,8 +23,9 @@ Feel free to open an Issue, or start a Discussion ... 😉
   https://www.LineageOS.org
   https://github.com/LineageOS
 
-# Apps:
-## Stores:
+## Windows 
+## Apps:
+### Stores:
 - Komi Store
   (For GitHub-Hosted-Apps!)
   https://github.com/komi-store/komi-store
@@ -54,6 +58,10 @@ Feel free to open an Issue, or start a Discussion ... 😉
 - (Fossify) Launcher
   https://www.
 - Lawnchair (Launcher)
+  https://www.
+
+## Widgets:
+- Smartspacer
   https://www.
 
 ## Phone:
@@ -131,6 +139,8 @@ Feel free to open an Issue, or start a Discussion ... 😉
 - Follow, 2
 
 # Screenshots of my Desktop:
+This is a example how a Desktop can look ... ;-)
+
 ## Page 1
   (Screenshot)
   - Folder 1
