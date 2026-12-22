@@ -8,17 +8,15 @@ Feel free to open an Issue, or start a Discussion ... 😉
 Software is sorted in the order you should try/install them. (More or less by the Spirit and the Skills you need.) 🙂
 
 ## OSes:
-### ROMs:
+### Firmware (ROMs):
 - Manufacturer ROM
   - Samsung ROM
-    https://www.
+    https://www.sammobile.com/firmwares/
   - Nothing ROM
-    https://www.
-- Manufacturer ROM Rooted
-  - Samsung
-    https://www.
-  - Nothing
-    https://www.
+    https://nothingarchive.tech/docs/firmware
+- Manufacturer ROM Rooted (How-to)
+  - Samsung & Nothing
+    https://topjohnwu.github.io/Magisk/install.html
 - Lineage OS
   https://www.LineageOS.org
   https://github.com/LineageOS
