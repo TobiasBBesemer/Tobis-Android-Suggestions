@@ -33,6 +33,7 @@ Software is sorted in the order you should try/install them. (More or less by th
 - Magisk
   (Makes Root!)
   https://www.
+  https://github.com/topjohnwu/Magisk
 - Shizuku
   https://www.
 - Dhizuku
