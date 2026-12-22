@@ -23,8 +23,23 @@ Software is sorted in the order you should try/install them. (More or less by th
   https://www.LineageOS.org
   https://github.com/LineageOS
 
-## Windows 
-## Apps:
+## PC Tools for Rooting:
+### Windows:
+- Drivers
+  https://www.
+- Platform Tools
+  https://www.
+
+## Android-Apps:
+### Rooting & SU
+- Magisk
+  (Makes Root!)
+  https://www.
+- Shizuku
+  https://www.
+- Dhizuku
+  https://www.
+
 ### Stores:
 - Komi Store
   (For GitHub-Hosted-Apps!)
@@ -45,38 +60,29 @@ Software is sorted in the order you should try/install them. (More or less by th
   (For Hacking!)
   https://www.
 
-## Rooting & SU
-- Magisk
-  (Makes Root!)
-  https://www.
-- Shizuku
-  https://www.
-- Dhizuku
-  https://www.
-
-## Launcher:
+### Launcher:
 - (Fossify) Launcher
   https://www.
 - Lawnchair (Launcher)
   https://www.
 
-## Widgets:
+### Widgets:
 - Smartspacer
   https://www.
 
-## Phone:
+### Phone:
 - (Fossify) Phone
   https://www.
 - (Google) Phone
   https://www.
   
-## Contacts:
+### Contacts:
 - (Fossify) Contacts
   https://www.
 - (Google) Contacts
   https://www.
 
-## Galleries:
+### Galleries:
 - (Fossify) Gallery
   https://github.com/FossifyOrg/Gallery
 - (Google) Photos
@@ -84,13 +90,13 @@ Software is sorted in the order you should try/install them. (More or less by th
 - F-Stop
   https://www.
 
-## Media-Tools:
+### Media-Tools:
 - Image Toolbox
   https://www.
 - FFmpeg Media Encoder
   https://www.
 
-## File-Manager:
+### File-Manager:
 - Buge Files
   https://github.com/BugeStudioTeam/Buge-Files
 - Ghost Commander
@@ -100,7 +106,7 @@ Software is sorted in the order you should try/install them. (More or less by th
 - Files by Google
   https://www.
 
-## Development:
+### Development:
 - GitHub
   https://www.
 - GSYGithubApp
@@ -112,17 +118,17 @@ Software is sorted in the order you should try/install them. (More or less by th
 - VSCodroid
   https://www.
 
-## Hacking:
+### Hacking:
 - Nethunter
   (Root needed!)
   https://www.
 
-## Security:
+### Security:
 - AFWall+
   (Root needed!)
   https://www.
 
-## Anti-Virus:
+### Anti-Virus:
 - VirusTotal
   https://www.
 - Kaspersky
@@ -130,11 +136,12 @@ Software is sorted in the order you should try/install them. (More or less by th
   https://www.kaspersky.de/downloads/standard
 
 # Settings:
-## Follow
+## Folders:
+### Follow
 - Follow
 - Follow, too
 
-## Follow, 2
+### Follow, 2
 - Follow
 - Follow, 2
 
