@@ -81,6 +81,12 @@ Software is sorted in the order you should try/install them. (More or less by th
 - (Google) Contacts
   https://www.
 
+### Cameras:
+- Open Camera
+  https://www.
+- Libre Camera
+  https://www.
+
 ### Galleries:
 - (Fossify) Gallery
   https://github.com/FossifyOrg/Gallery
@@ -93,6 +99,12 @@ Software is sorted in the order you should try/install them. (More or less by th
 - Image Toolbox
   https://www.
 - FFmpeg Media Encoder
+  https://www.
+
+### Browsers:
+- Firefox
+  https://www.
+- Chrome
   https://www.
 
 ### File-Manager:
