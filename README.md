@@ -22,11 +22,11 @@ Software is sorted in the order you should try/install them. (More or less by th
   https://github.com/LineageOS
 
 ## PC Tools for Rooting:
-### Windows:
+### Linux, Mac, Windows:
 - Drivers
   https://www.
-- Platform Tools
-  https://www.
+- SDK Platform-Tools
+  https://developer.android.com/tools/releases/platform-tools
 
 ## Android-Apps:
 ### Rooting & SU
