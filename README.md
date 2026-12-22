@@ -23,8 +23,8 @@ Software is sorted in the order you should try/install them. (More or less by th
 
 ## PC Tools for Rooting:
 ### Linux, Mac, Windows:
-- Drivers
-  https://www.
+- Google USB Driver for Windows
+  https://developer.android.com/studio/run/win-usb
 - SDK Platform-Tools
   https://developer.android.com/tools/releases/platform-tools
 
