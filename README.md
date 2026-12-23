@@ -176,7 +176,7 @@ Software is sorted in the order you should try/install them. (More or less by th
   https://www.win-rar.com/rar-for-android.html
 
 ### Development:
-- GitHub
+- GitHub (Mobile)
   https://www.
 - GSYGithubApp
   https://www.
