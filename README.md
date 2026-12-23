@@ -35,15 +35,15 @@ Software is sorted in the order you should try/install them. (More or less by th
 - odin4 for Samsung Devices for Linux
   https://github.com/Llucs/odin4
 - Odin for Windows
-  http://www.
+  https://odindownload.com/
 
 ## Apps download Pages:
 - LineageOS Apps
   https://www.sebaubuntu.dev/lineageapps.html
 - APKPure
-  https://www.
+  https://www.APKPure.com
 - APKMirror
-  https://www.
+  https://APKMirror.com
 - Play Store
   https://play.google.com/
 - GApps
