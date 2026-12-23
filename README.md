@@ -27,6 +27,10 @@ Software is sorted in the order you should try/install them. (More or less by th
   https://developer.android.com/studio/run/win-usb
 - SDK Platform-Tools
   https://developer.android.com/tools/releases/platform-tools
+- odin4 for Samsung Devices for Linux
+  https://github.com/Llucs/odin4
+- Odin for Windows
+  http://www.
 
 ## Apps download Pages:
 - LineageOS Apps
