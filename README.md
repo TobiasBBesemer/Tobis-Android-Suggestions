@@ -53,8 +53,8 @@ Software is sorted in the order you should try/install them. (More or less by th
 ### Rooting & SU
 - Magisk
   (Makes Root!)
-  https://www.
   https://github.com/topjohnwu/Magisk
+  https://topjohnwu.github.io/Magisk/
 - Shizuku
   https://www.
 - Dhizuku
