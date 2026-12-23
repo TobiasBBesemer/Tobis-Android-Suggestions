@@ -56,7 +56,7 @@ Software is sorted in the order you should try/install them. (More or less by th
   https://github.com/topjohnwu/Magisk
   https://topjohnwu.github.io/Magisk/
 - Shizuku
-  https://www.
+  https://github.com/RikkaApps/Shizuku
 - Dhizuku
   https://www.
 
