@@ -20,11 +20,11 @@ Software is sorted in the order you should try/install them. (More or less by th
 - GrapheneOS
   https://grapheneos.org/
   https://github.com/GrapheneOS
-- Lineage OS
+- LineageOS
   https://www.LineageOS.org
   https://github.com/LineageOS
 - UBPorts
-  https://www.
+  https://ubports.com/
 
 ## PC Tools for Rooting:
 ### Linux, Mac, Windows:
