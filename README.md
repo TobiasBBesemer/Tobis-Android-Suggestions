@@ -173,7 +173,7 @@ Software is sorted in the order you should try/install them. (More or less by th
 - 7Z
   https://play.google.com/store/apps/details/7Z_Zip_7Zip_Rar_File_Manager?id=com.sociosoft.unzip
 - RAR
-  https://www.
+  https://www.win-rar.com/rar-for-android.html
 
 ### Development:
 - GitHub
