@@ -58,7 +58,7 @@ Software is sorted in the order you should try/install them. (More or less by th
 - Shizuku
   https://github.com/RikkaApps/Shizuku
 - Dhizuku
-  https://www.
+  https://github.com/iamr0s/Dhizuku
 
 ### Stores:
 - Komi Store
