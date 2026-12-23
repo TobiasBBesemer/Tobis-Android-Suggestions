@@ -82,7 +82,7 @@ Software is sorted in the order you should try/install them. (More or less by th
 
 ### Installer:
 - InstallerX Revived
-  https://www.
+  https://github.com/wxxsfxyzm/InstallerX-Revived
 - APKMirror Installer (beta)
   https://www.apkmirror.com/apk/apkmirror/apkmirror-installer-official/
 
