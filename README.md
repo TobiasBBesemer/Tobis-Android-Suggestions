@@ -97,7 +97,7 @@ Software is sorted in the order you should try/install them. (More or less by th
 - (Google) Phone
   https://www.
 
-### Voicebox:
+### VoiceBox:
 - ...
   https://www.
 
@@ -126,9 +126,17 @@ Software is sorted in the order you should try/install them. (More or less by th
   https://www.
 
 ### Browsers:
+- Fennec
+  https://www.
 - Firefox
   https://www.
+- Firefox Nightly
+  https://www.
 - Chrome
+  https://www.
+- Chrome Canary
+  https://www.
+- Tor Browser
   https://www.
 
 ### File-Manager:
@@ -139,6 +147,12 @@ Software is sorted in the order you should try/install them. (More or less by th
 - Total Commander
   https://www.
 - Files by Google
+  https://www.
+
+### Packer:
+- 7-Zip
+  https://www.
+- RAR
   https://www.
 
 ### Development:
@@ -169,6 +183,12 @@ Software is sorted in the order you should try/install them. (More or less by th
 - Kaspersky
   (Try the free 'Standard Edition'!)
   https://www.kaspersky.de/downloads/standard
+
+### Backup:
+- Neo
+  https://www.
+- ...
+  https://www.
 
 ### Participate:
 - I2P
