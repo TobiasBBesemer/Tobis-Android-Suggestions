@@ -28,6 +28,18 @@ Software is sorted in the order you should try/install them. (More or less by th
 - SDK Platform-Tools
   https://developer.android.com/tools/releases/platform-tools
 
+## Apps download Pages:
+- LineageOS Apps
+  https://www.sebaubuntu.dev/lineageapps.html
+- APKPure
+  https://www.
+- APKMirror
+  https://www.
+- Play Store
+  https://play.google.com/
+- GApps
+  https://www.
+
 ## Android-Apps:
 ### Rooting & SU
 - Magisk
