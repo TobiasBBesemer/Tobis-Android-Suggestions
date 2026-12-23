@@ -80,6 +80,12 @@ Software is sorted in the order you should try/install them. (More or less by th
   (For Hacking!)
   https://www.
 
+### Installer:
+- InstallerX Revived
+  https://www.
+- APKMirror Installer (beta)
+  https://www.apkmirror.com/apk/apkmirror/apkmirror-installer-official/
+
 ### Launcher:
 - (Fossify) Launcher
   https://www.
