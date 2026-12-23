@@ -85,6 +85,11 @@ Software is sorted in the order you should try/install them. (More or less by th
   https://www.
 - Lawnchair (Launcher)
   https://www.
+- Supernova
+  https://www.
+- Build-in Launcher
+  (Your build-in launcher!)
+  https://www.
 
 ### Widgets:
 - Smartspacer
