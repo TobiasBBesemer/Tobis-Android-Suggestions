@@ -85,16 +85,24 @@ Software is sorted in the order you should try/install them. (More or less by th
 - Smartspacer
   https://www.
 
+### Contacts:
+- (Fossify) Contacts
+  https://www.
+- (Google) Contacts
+  https://www.
+
 ### Phone:
 - (Fossify) Phone
   https://www.
 - (Google) Phone
   https://www.
-  
-### Contacts:
-- (Fossify) Contacts
+
+### Voicebox:
+- ...
   https://www.
-- (Google) Contacts
+
+### Messenger:
+- ...
   https://www.
 
 ### Cameras:
