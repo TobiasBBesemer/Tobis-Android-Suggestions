@@ -17,9 +17,14 @@ Software is sorted in the order you should try/install them. (More or less by th
 - Manufacturer ROM Rooted (How-to)
   - Samsung & Nothing
     https://topjohnwu.github.io/Magisk/install.html
+- GrapheneOS
+  https://grapheneos.org/
+  https://github.com/GrapheneOS
 - Lineage OS
   https://www.LineageOS.org
   https://github.com/LineageOS
+- UBPorts
+  https://www.
 
 ## PC Tools for Rooting:
 ### Linux, Mac, Windows:
@@ -130,9 +135,13 @@ Software is sorted in the order you should try/install them. (More or less by th
   https://www.
 - Firefox
   https://www.
+- Firefox Beta
+  https://www.
 - Firefox Nightly
   https://www.
 - Chrome
+  https://www.
+- Chrome Beta
   https://www.
 - Chrome Canary
   https://www.
