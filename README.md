@@ -43,11 +43,11 @@ Software is sorted in the order you should try/install them. (More or less by th
 - APKPure
   https://www.APKPure.com
 - APKMirror
-  https://APKMirror.com
+  https://www.APKMirror.com
 - Play Store
   https://play.google.com/
 - GApps
-  https://www.
+  https://opengapps.org/
 
 ## Android-Apps:
 ### Rooting & SU
