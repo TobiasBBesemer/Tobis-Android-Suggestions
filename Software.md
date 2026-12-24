@@ -187,7 +187,7 @@ Software is sorted in the order you should try/install them. (More or less by th
   https://www.
 - Ghost Commander
   https://sites.google.com/site/ghostcommander1/
-  https://www.
+  https://sourceforge.net/projects/ghostcommander/
 - Total Commander
   https://www.
 - Files by Google
