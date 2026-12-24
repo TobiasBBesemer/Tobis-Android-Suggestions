@@ -192,6 +192,7 @@ Software is sorted in the order you should try/install them. (More or less by th
 - Amaze
   https://www.
 - Ghost Commander
+  https://sites.google.com/site/ghostcommander1/
   https://www.
 - Total Commander
   https://www.
