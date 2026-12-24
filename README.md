@@ -118,6 +118,13 @@ Software is sorted in the order you should try/install them. (More or less by th
   https://www.
 
 ### Messenger:
+- Texto
+  (SMS/MMS)
+  https://github.com/Addymore/Texto
+- Discord
+  https://www.
+- (Facebook) Messenger
+  https://www.
 - ...
   https://www.
 
