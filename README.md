@@ -126,6 +126,10 @@ Software is sorted in the order you should try/install them. (More or less by th
   https://www.
 - Libre Camera
   https://www.
+- ...
+  https://www.
+- GeoTag Camera
+  https://github.com/konkomaji/geotagcamera
 
 ### Galleries:
 - (Fossify) Gallery
