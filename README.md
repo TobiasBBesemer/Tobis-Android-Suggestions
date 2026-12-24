@@ -127,6 +127,12 @@ Software is sorted in the order you should try/install them. (More or less by th
   https://www.
 - (Facebook) Messenger
   https://www.
+- Telegram
+  (Needs registration with Phone-Number!)
+  https://www.
+- WhatsApp
+  (Needs registration with Phone-Number!)
+  https://www.
 - ...
   https://www.
 
