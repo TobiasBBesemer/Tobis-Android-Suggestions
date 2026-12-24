@@ -133,6 +133,8 @@ Software is sorted in the order you should try/install them. (More or less by th
   https://www.
 - Libre Camera
   https://www.
+- (LineageOS) Aperture
+  https://www.
 - ...
   https://www.
 - GeoTag Camera
