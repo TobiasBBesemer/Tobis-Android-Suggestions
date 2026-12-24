@@ -136,7 +136,7 @@ Software is sorted in the order you should try/install them. (More or less by th
 - Libre Camera
   https://www.
 - (Fossify) Camera
-  https://www.
+  https://github.com/FossifyOrg/Camera
 - (LineageOS) Aperture
   https://www.
 - ...
