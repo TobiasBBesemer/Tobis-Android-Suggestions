@@ -183,8 +183,14 @@ Software is sorted in the order you should try/install them. (More or less by th
   https://www.
 
 ### File-Manager:
+- (Fossify) Files
+  https://www.
+- Material Files
+  https://www.
 - Buge Files
   https://github.com/BugeStudioTeam/Buge-Files
+- Amaze
+  https://www.
 - Ghost Commander
   https://www.
 - Total Commander
