@@ -137,7 +137,7 @@ Software is sorted in the order you should try/install them. (More or less by th
   https://www.
 - (Fossify) Camera
   https://github.com/FossifyOrg/Camera
-- (LineageOS) Aperture
+- (LineageOS) (Aperture) Camera
   https://www.
 - ...
   https://www.
