@@ -93,6 +93,8 @@ Software is sorted in the order you should try/install them. (More or less by th
   https://www.
 - Supernova
   https://www.
+- (LineageOS) ... (Launcher)
+  https://www.
 - Build-in Launcher
   (Your build-in launcher!)
   https://www.
@@ -132,6 +134,8 @@ Software is sorted in the order you should try/install them. (More or less by th
 - Open Camera
   https://www.
 - Libre Camera
+  https://www.
+- (Fossify) Camera
   https://www.
 - (LineageOS) Aperture
   https://www.
