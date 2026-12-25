@@ -159,7 +159,7 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
   [Homepage](https://www.)
   [Play Store](https://play.google.com/store/apps/details/)
 
-## AI
+## Concerns
 ### AIs:
 - ...
 - Claude by Anthropic
@@ -167,6 +167,12 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
   [Play Store](https://play.google.com/store/apps/details?id=com.anthropic.claude)
 - ...
   https://www.
+
+## Google
+...
+
+## Meta
+...
 
 ## Office
 ### Calculators:
