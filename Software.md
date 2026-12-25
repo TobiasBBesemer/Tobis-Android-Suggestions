@@ -138,27 +138,31 @@ Software is sorted in the order you should try/install them. (More or less by th
   https://www.
 
 ### Cameras:
+- (Fossify) Camera
+  [GitHub](https://github.com/FossifyOrg/Camera)
 - Open Camera
   [Homepage](https://opencamera.org.uk/)
   [SourceForge](https://sourceforge.net/projects/opencamera/)
 - Libre Camera
   https://www.
-- (Fossify) Camera
-  [GitHub](https://github.com/FossifyOrg/Camera)
-- (LineageOS) (Aperture) Camera
-  https://www.
 - ...
   https://www.
 - GeoTag Camera
   [GitHub](https://github.com/konkomaji/geotagcamera)
+- (LineageOS) (Aperture) Camera
+  https://www.
+- (Google) Camera
+  [Homepage](https://www.)
+  [Play Store](https://play.google.com/store/apps/details/)
 
 ### Galleries:
 - (Fossify) Gallery
   [GitHub](https://github.com/FossifyOrg/Gallery)
-- (Google) Photos
+- F-Stop
+  (Try the free 'Standard Edition'!)
   [Homepage](https://www.)
   [Play Store](https://play.google.com/store/apps/details/)
-- F-Stop
+- (Google) Photos
   [Homepage](https://www.)
   [Play Store](https://play.google.com/store/apps/details/)
 
