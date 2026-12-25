@@ -181,9 +181,9 @@ Software is sorted in the order you should try/install them. (More or less by th
 - Firefox Beta
   [Homepage](https://www.)
   [Play Store](https://play.google.com/store/apps/details/)
-- Firefox Nightly
+- Firefox Nightly for Developers
   [Homepage](https://www.)
-  [Play Store](https://play.google.com/store/apps/details/)
+  [Play Store](https://play.google.com/store/apps/details?id=org.mozilla.fenix)
 - Chrome
   [Homepage](https://www.)
   [Play Store](https://play.google.com/store/apps/details/)
@@ -192,7 +192,7 @@ Software is sorted in the order you should try/install them. (More or less by th
   [Play Store](https://play.google.com/store/apps/details/)
 - Chrome Canary
   [Homepage](https://www.)
-  [Play Store](https://play.google.com/store/apps/details/)
+  [Play Store](https://play.google.com/store/apps/details?id=com.chrome.canary)
 - Tor Browser
   [Homepage](https://www.)
   [Play Store](https://play.google.com/store/apps/details/)
