@@ -197,6 +197,17 @@ Software is sorted in the order you should try/install them. (More or less by th
   [Homepage](https://www.)
   [Play Store](https://play.google.com/store/apps/details/)
 
+### AI:
+- ...
+- Claude by Anthropic
+  Homepage
+  [Play Store](https://play.google.com/store/apps/details?id=com.anthropic.claude)
+- ...
+  https://www.
+
+### Office:
+- ...
+
 ### File-Manager:
 - (Fossify) Files
   [GitHub](https://github.com/)
