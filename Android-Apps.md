@@ -175,6 +175,10 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
 ## Meta
 ...
 
+## Socials
+- Reddit
+  ...
+
 ## Office
 ### Calculators:
 - ...
