@@ -1,4 +1,4 @@
-# Software:
+# Software
 Software is sorted in the order you should try/install them. (More or less by the Spirit and the Skills you need.) 🙂
 
 ## OSes:
