@@ -5,9 +5,9 @@ Software is sorted in the order you should try/install them. (More or less by th
 ### Firmware (ROMs):
 - Manufacturer ROM
   - Samsung ROM
-    https://www.sammobile.com/firmwares/
+    [Download](https://www.sammobile.com/firmwares/)
   - Nothing ROM
-    https://nothingarchive.tech/docs/firmware
+    [Download](https://nothingarchive.tech/docs/firmware)
 - Manufacturer ROM Rooting (How-to)
   - Samsung & Nothing
     [Documentation](https://topjohnwu.github.io/Magisk/install.html)
@@ -64,6 +64,7 @@ Software is sorted in the order you should try/install them. (More or less by th
   [GitHub](https://github.com/)
 - F-Droid
   (For OSS!)
+  [Homepage](https://www.)
   [GitHub](https://github.com/f-droid/fdroidclient)
 - Play Store
   [Homepage](https://play.google.com/)
@@ -101,14 +102,14 @@ Software is sorted in the order you should try/install them. (More or less by th
 - (Fossify) Contacts
   [GitHub](https://github.com/)
 - (Google) Contacts
-  https://www.
+  [Homepage](https://www.)
   [Play Store](https://play.google.com/store/apps/details/)
 
 ### Phone:
 - (Fossify) Phone
   [GitHub](https://github.com/)
 - (Google) Phone
-  https://www.
+  [Homepage](https://www.)
   [Play Store](https://play.google.com/store/apps/details/)
 
 ### VoiceBox:
@@ -120,18 +121,18 @@ Software is sorted in the order you should try/install them. (More or less by th
   (SMS/MMS)
   [GitHub](https://github.com/Addymore/Texto)
 - Discord
-  https://www.
+  [Homepage](https://www.)
   [Play Store](https://play.google.com/store/apps/details/)
 - (Facebook) Messenger
   [Homepage](https://www.)
   [Play Store](https://play.google.com/store/apps/details/)
 - Telegram
   (Needs registration with Phone-Number!)
-  https://www.
+  [Homepage](https://www.)
   [Play Store](https://play.google.com/store/apps/details/)
 - WhatsApp
   (Needs registration with Phone-Number!)
-  https://www.
+  [Homepage](https://www.)
   [Play Store](https://play.google.com/store/apps/details/)
 - ...
   https://www.
@@ -155,9 +156,10 @@ Software is sorted in the order you should try/install them. (More or less by th
 - (Fossify) Gallery
   [GitHub](https://github.com/FossifyOrg/Gallery)
 - (Google) Photos
-  https://www.
+  [Homepage](https://www.)
   [Play Store](https://play.google.com/store/apps/details/)
 - F-Stop
+  [Homepage](https://www.)
   [Play Store](https://play.google.com/store/apps/details/)
 
 ### Media-Tools:
@@ -170,25 +172,25 @@ Software is sorted in the order you should try/install them. (More or less by th
 - Fennec
   https://www.
 - Firefox
-  https://www.
+  [Homepage](https://www.)
   [Play Store](https://play.google.com/store/apps/details/)
 - Firefox Beta
-  https://www.
+  [Homepage](https://www.)
   [Play Store](https://play.google.com/store/apps/details/)
 - Firefox Nightly
-  https://www.
+  [Homepage](https://www.)
   [Play Store](https://play.google.com/store/apps/details/)
 - Chrome
-  https://www.
+  [Homepage](https://www.)
   [Play Store](https://play.google.com/store/apps/details/)
 - Chrome Beta
-  https://www.
+  [Homepage](https://www.)
   [Play Store](https://play.google.com/store/apps/details/)
 - Chrome Canary
-  https://www.
+  [Homepage](https://www.)
   [Play Store](https://play.google.com/store/apps/details/)
 - Tor Browser
-  https://www.
+  [Homepage](https://www.)
   [Play Store](https://play.google.com/store/apps/details/)
 
 ### File-Manager:
@@ -200,6 +202,7 @@ Software is sorted in the order you should try/install them. (More or less by th
   [Homepage](https://bugestudio.website/files/)
   [GitHub](https://github.com/BugeStudioTeam/Buge-Files)
 - Amaze
+  [Homepage](https://www.)
   [GitHub](https://github.com/)
   [Play Store](https://play.google.com/store/apps/details/)
 - Ghost Commander
@@ -209,7 +212,7 @@ Software is sorted in the order you should try/install them. (More or less by th
   [Homepage](https://www.ghisler.com/android.htm)
   [Play Store](https://play.google.com/store/apps/details/)
 - Files by Google
-  https://www.
+  [Homepage](https://www.)
   [Play Store](https://play.google.com/store/apps/details/)
 
 ### Packer:
