@@ -1,8 +1,8 @@
-# Android-Apps:
+# Android-Apps
 Android-Apps are sorted in the order you should try/install them. (More or less by the Spirit and the Skills you need.) 🙂
 
 ## Installation
-### Rooting & SU
+### Rooting & SU:
 - Magisk
   (Makes Root!)
   [GitHub](https://github.com/topjohnwu/Magisk)
@@ -39,6 +39,7 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
 - APKMirror Installer (beta)
   [Homepage](https://www.apkmirror.com/apk/apkmirror/apkmirror-installer-official/)
 
+## Desktop
 ### Launcher:
 - (Fossify) Launcher
   [GitHub](https://github.com/)
@@ -56,6 +57,7 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
 - Smartspacer
   [GitHub](https://github.com/)
 
+## Communication
 ### Contacts:
 - (Fossify) Contacts
   [GitHub](https://github.com/)
@@ -63,18 +65,18 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
   [Homepage](https://www.)
   [Play Store](https://play.google.com/store/apps/details/)
 
-### Phone:
+### Phones:
 - (Fossify) Phone
   [GitHub](https://github.com/)
 - (Google) Phone
   [Homepage](https://www.)
   [Play Store](https://play.google.com/store/apps/details/)
 
-### VoiceBox:
+### VoiceBoxes:
 - ...
   https://www.
 
-### Messenger:
+### Messengers:
 - Texto
   (SMS/MMS)
   [GitHub](https://github.com/Addymore/Texto)
@@ -95,6 +97,7 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
 - ...
   https://www.
 
+## Media
 ### Cameras:
 - (Fossify) Camera
   [GitHub](https://github.com/FossifyOrg/Camera)
@@ -130,6 +133,7 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
 - FFmpeg Media Encoder
   [Play Store](https://play.google.com/store/apps/details/)
 
+## WWW
 ### Browsers:
 - Fennec
   https://www.
@@ -155,7 +159,8 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
   [Homepage](https://www.)
   [Play Store](https://play.google.com/store/apps/details/)
 
-### AI:
+## AI
+### AIs:
 - ...
 - Claude by Anthropic
   Homepage
@@ -163,10 +168,14 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
 - ...
   https://www.
 
-### Office:
+## Office
+### Calculators:
 - ...
 
-### Storage:
+### Calendars:
+- ...
+
+## Storages
 - MEGA
   ...
 - Dropbox
@@ -176,7 +185,8 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
 - (Google) One
   ...
 
-### File-Manager:
+## Tools
+### File-Managers:
 - (Fossify) Files
   [GitHub](https://github.com/)
 - Material Files
@@ -198,30 +208,12 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
   [Homepage](https://www.)
   [Play Store](https://play.google.com/store/apps/details/)
 
-### Packer:
+### Packers:
 - 7Z
   [Play Store](https://play.google.com/store/apps/details/7Z_Zip_7Zip_Rar_File_Manager?id=com.sociosoft.unzip)
 - RAR
   [Homepage](https://www.win-rar.com/rar-for-android.html)
   [Play Store](https://play.google.com/store/apps/details/)
-
-### Development:
-- GitHub (Mobile)
-  [Homepage](https://www.)
-  [Play Store](https://play.google.com/store/apps/details/)
-- GSYGithubApp
-  [GitHub](https://github.com/)
-- Gitling
-  [GitHub](https://github.com/)
-- Android Code Studio
-  https://www.
-- VSCodroid
-  [GitHub](https://github.com/)
-
-### Hacking:
-- Nethunter
-  (Root needed!)
-  [Homepage](https://www.)
 
 ### Security:
 - AFWall+
@@ -235,13 +227,32 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
   (Try the free 'Standard Edition'!)
   [Homepage](https://www.kaspersky.de/downloads/standard)
 
-### Backup:
+### Backups:
 - Neo
   https://www.
 - ...
   [Play Store](https://play.google.com/store/apps/details/)
 
-### Participate:
+## Development
+- GitHub (Mobile)
+  [Homepage](https://www.)
+  [Play Store](https://play.google.com/store/apps/details/)
+- GSYGithubApp
+  [GitHub](https://github.com/)
+- Gitling
+  [GitHub](https://github.com/)
+- Android Code Studio
+  https://www.
+- VSCodroid
+  [GitHub](https://github.com/)
+
+## Participate
 - I2P
   [GitHub](https://github.com/)
   [Play Store](https://play.google.com/store/apps/details/)
+
+## Hacking
+- Nethunter
+  (Root needed!)
+  [Homepage](https://www.)
+- ...
