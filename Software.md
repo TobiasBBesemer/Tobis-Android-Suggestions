@@ -102,12 +102,14 @@ Software is sorted in the order you should try/install them. (More or less by th
   [GitHub](https://github.com/)
 - (Google) Contacts
   https://www.
+  [Play Store](https://play.google.com/store/apps/details/)
 
 ### Phone:
 - (Fossify) Phone
   [GitHub](https://github.com/)
 - (Google) Phone
   https://www.
+  [Play Store](https://play.google.com/store/apps/details/)
 
 ### VoiceBox:
 - ...
@@ -119,21 +121,25 @@ Software is sorted in the order you should try/install them. (More or less by th
   [GitHub](https://github.com/Addymore/Texto)
 - Discord
   https://www.
+  [Play Store](https://play.google.com/store/apps/details/)
 - (Facebook) Messenger
   [Homepage](https://www.)
+  [Play Store](https://play.google.com/store/apps/details/)
 - Telegram
   (Needs registration with Phone-Number!)
   https://www.
+  [Play Store](https://play.google.com/store/apps/details/)
 - WhatsApp
   (Needs registration with Phone-Number!)
   https://www.
+  [Play Store](https://play.google.com/store/apps/details/)
 - ...
   https://www.
 
 ### Cameras:
 - Open Camera
   [Homepage](https://opencamera.org.uk/)
-  https://sourceforge.net/projects/opencamera/
+  [SourceForge](https://sourceforge.net/projects/opencamera/)
 - Libre Camera
   https://www.
 - (Fossify) Camera
@@ -150,32 +156,40 @@ Software is sorted in the order you should try/install them. (More or less by th
   [GitHub](https://github.com/FossifyOrg/Gallery)
 - (Google) Photos
   https://www.
+  [Play Store](https://play.google.com/store/apps/details/)
 - F-Stop
-  https://www.
+  [Play Store](https://play.google.com/store/apps/details/)
 
 ### Media-Tools:
 - Image Toolbox
   https://www.
 - FFmpeg Media Encoder
-  https://www.
+  [Play Store](https://play.google.com/store/apps/details/)
 
 ### Browsers:
 - Fennec
   https://www.
 - Firefox
   https://www.
+  [Play Store](https://play.google.com/store/apps/details/)
 - Firefox Beta
   https://www.
+  [Play Store](https://play.google.com/store/apps/details/)
 - Firefox Nightly
   https://www.
+  [Play Store](https://play.google.com/store/apps/details/)
 - Chrome
   https://www.
+  [Play Store](https://play.google.com/store/apps/details/)
 - Chrome Beta
   https://www.
+  [Play Store](https://play.google.com/store/apps/details/)
 - Chrome Canary
   https://www.
+  [Play Store](https://play.google.com/store/apps/details/)
 - Tor Browser
   https://www.
+  [Play Store](https://play.google.com/store/apps/details/)
 
 ### File-Manager:
 - (Fossify) Files
@@ -187,24 +201,28 @@ Software is sorted in the order you should try/install them. (More or less by th
   [GitHub](https://github.com/BugeStudioTeam/Buge-Files)
 - Amaze
   [GitHub](https://github.com/)
+  [Play Store](https://play.google.com/store/apps/details/)
 - Ghost Commander
   [Homepage](https://sites.google.com/site/ghostcommander1/)
-  https://sourceforge.net/projects/ghostcommander/
+  [SourceForge](https://sourceforge.net/projects/ghostcommander/)
 - Total Commander
   [Homepage](https://www.ghisler.com/android.htm)
-  https://www.
+  [Play Store](https://play.google.com/store/apps/details/)
 - Files by Google
   https://www.
+  [Play Store](https://play.google.com/store/apps/details/)
 
 ### Packer:
 - 7Z
-  https://play.google.com/store/apps/details/7Z_Zip_7Zip_Rar_File_Manager?id=com.sociosoft.unzip
+  [Play Store](https://play.google.com/store/apps/details/7Z_Zip_7Zip_Rar_File_Manager?id=com.sociosoft.unzip)
 - RAR
   [Homepage](https://www.win-rar.com/rar-for-android.html)
+  [Play Store](https://play.google.com/store/apps/details/)
 
 ### Development:
 - GitHub (Mobile)
   [Homepage](https://www.)
+  [Play Store](https://play.google.com/store/apps/details/)
 - GSYGithubApp
   [GitHub](https://github.com/)
 - Gitling
@@ -226,7 +244,7 @@ Software is sorted in the order you should try/install them. (More or less by th
 
 ### Anti-Virus:
 - VirusTotal
-  https://www.
+  [Play Store](https://play.google.com/store/apps/details/)
 - Kaspersky
   (Try the free 'Standard Edition'!)
   [Homepage](https://www.kaspersky.de/downloads/standard)
@@ -235,8 +253,9 @@ Software is sorted in the order you should try/install them. (More or less by th
 - Neo
   https://www.
 - ...
-  https://www.
+  [Play Store](https://play.google.com/store/apps/details/)
 
 ### Participate:
 - I2P
   [GitHub](https://github.com/)
+  [Play Store](https://play.google.com/store/apps/details/)
