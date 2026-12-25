@@ -43,6 +43,7 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
 ## Desktop
 ### Launchers:
 - (Fossify) Launcher
+  [Homepage](https://www.fossify.org/)
   [GitHub](https://github.com/)
 - Lawnchair (Launcher)
   [GitHub](https://github.com/)
