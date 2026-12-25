@@ -98,7 +98,7 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
 - ...
   https://www.
 
-## Media
+## Medias
 ### Cameras:
 - (Fossify) Camera
   [GitHub](https://github.com/FossifyOrg/Camera)
@@ -128,13 +128,17 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
   [Homepage](https://www.)
   [Play Store](https://play.google.com/store/apps/details/)
 
-### Media-Tools:
+### Medias-Tools:
 - Image Toolbox
   https://www.
 - FFmpeg Media Encoder
   [Play Store](https://play.google.com/store/apps/details/)
 
-### Media-Players:
+### Medias-Players:
+- foobar2000
+  ...
+- VLC
+  ...
 - ...
 
 ## WWW
