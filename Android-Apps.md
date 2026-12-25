@@ -194,6 +194,10 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
 ### Calculators:
 - ...
 
+### Texts:
+- Xed Editor
+  [GitHub](https://github.com/Xed-Editor/Xed-Editor)
+
 ### Calendars:
 - ...
 
