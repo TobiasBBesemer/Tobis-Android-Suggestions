@@ -183,6 +183,7 @@ Software is sorted in the order you should try/install them. (More or less by th
 - Material Files
   https://github.com/zhanghai/MaterialFiles
 - Buge Files
+  https://bugestudio.website/files/
   https://github.com/BugeStudioTeam/Buge-Files
 - Amaze
   https://www.
