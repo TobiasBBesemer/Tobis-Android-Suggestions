@@ -33,14 +33,14 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
   (For Hacking!)
   [Homepage](https://www.)
 
-### Installer:
+### Installers:
 - InstallerX Revived
   [GitHub](https://github.com/wxxsfxyzm/InstallerX-Revived)
 - APKMirror Installer (beta)
   [Homepage](https://www.apkmirror.com/apk/apkmirror/apkmirror-installer-official/)
 
 ## Desktop
-### Launcher:
+### Launchers:
 - (Fossify) Launcher
   [GitHub](https://github.com/)
 - Lawnchair (Launcher)
@@ -195,8 +195,8 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
   [Homepage](https://bugestudio.website/files/)
   [GitHub](https://github.com/BugeStudioTeam/Buge-Files)
 - Amaze
-  [Homepage](https://www.)
-  [GitHub](https://github.com/)
+  [Homepage](https://teamamaze.xyz/)
+  [GitHub](https://github.com/TeamAmaze/AmazeFileManager)
   [Play Store](https://play.google.com/store/apps/details/)
 - Ghost Commander
   [Homepage](https://sites.google.com/site/ghostcommander1/)
@@ -220,7 +220,7 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
   (Root needed!)
   [GitHub](https://github.com/)
 
-### Anti-Virus:
+### Anti-Viruses:
 - VirusTotal
   [Play Store](https://play.google.com/store/apps/details/)
 - Kaspersky
