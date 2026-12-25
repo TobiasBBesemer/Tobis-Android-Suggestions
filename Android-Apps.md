@@ -9,6 +9,7 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
   [Documentation](https://topjohnwu.github.io/Magisk/)
 - Shizuku
   [GitHub](https://github.com/RikkaApps/Shizuku)
+  [Fork](https://github.com/thedjchi/Shizuku)
 - Dhizuku
   [GitHub](https://github.com/iamr0s/Dhizuku)
 
