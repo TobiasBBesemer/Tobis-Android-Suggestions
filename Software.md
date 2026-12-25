@@ -43,3 +43,4 @@ Software is sorted in the order you should try/install them. (More or less by th
 - GApps
   [Homepage](https://opengapps.org/)
 
+- [Android-Apps](Android-Apps.md)
