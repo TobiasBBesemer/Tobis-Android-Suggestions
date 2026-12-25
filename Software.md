@@ -8,15 +8,15 @@ Software is sorted in the order you should try/install them. (More or less by th
     https://www.sammobile.com/firmwares/
   - Nothing ROM
     https://nothingarchive.tech/docs/firmware
-- Manufacturer ROM Rooted (How-to)
+- Manufacturer ROM Rooting (How-to)
   - Samsung & Nothing
-    https://topjohnwu.github.io/Magisk/install.html
+    [Documentation](https://topjohnwu.github.io/Magisk/install.html)
 - GrapheneOS
   [Homepage](https://grapheneos.org/)
-  https://github.com/GrapheneOS
+  [GitHub](https://github.com/GrapheneOS)
 - LineageOS
   [Homepage](https://www.LineageOS.org)
-  https://github.com/LineageOS
+  [GitHub](https://github.com/LineageOS)
 - UBPorts
   [Homepage](https://ubports.com/)
 
@@ -27,7 +27,7 @@ Software is sorted in the order you should try/install them. (More or less by th
 - SDK Platform-Tools
   [Homepage](https://developer.android.com/tools/releases/platform-tools)
 - odin4 for Samsung Devices for Linux
-  https://github.com/Llucs/odin4
+  [GitHub](https://github.com/Llucs/odin4)
 - Odin for Windows
   [Homepage](https://odindownload.com/)
 
@@ -47,24 +47,24 @@ Software is sorted in the order you should try/install them. (More or less by th
 ### Rooting & SU
 - Magisk
   (Makes Root!)
-  https://github.com/topjohnwu/Magisk
+  [GitHub](https://github.com/topjohnwu/Magisk)
   [Documentation](https://topjohnwu.github.io/Magisk/)
 - Shizuku
-  https://github.com/RikkaApps/Shizuku
+  [GitHub](https://github.com/RikkaApps/Shizuku)
 - Dhizuku
-  https://github.com/iamr0s/Dhizuku
+  [GitHub](https://github.com/iamr0s/Dhizuku)
 
 ### Stores:
 - Komi Store
   (For GitHub-Hosted-Apps!)
-  https://github.com/komi-store/komi-store
+  [GitHub](https://github.com/komi-store/komi-store)
 - ObtainX
-  https://www.
+  [GitHub](https://github.com/)
 - Obtainium
-  https://www.
+  [GitHub](https://github.com/)
 - F-Droid
   (For OSS!)
-  https://github.com/f-droid/fdroidclient
+  [GitHub](https://github.com/f-droid/fdroidclient)
 - Play Store
   [Homepage](https://play.google.com/)
 - (Samsung) Galaxy Store
@@ -76,15 +76,15 @@ Software is sorted in the order you should try/install them. (More or less by th
 
 ### Installer:
 - InstallerX Revived
-  https://github.com/wxxsfxyzm/InstallerX-Revived
+  [GitHub](https://github.com/wxxsfxyzm/InstallerX-Revived)
 - APKMirror Installer (beta)
   [Homepage](https://www.apkmirror.com/apk/apkmirror/apkmirror-installer-official/)
 
 ### Launcher:
 - (Fossify) Launcher
-  https://www.
+  [GitHub](https://github.com/)
 - Lawnchair (Launcher)
-  https://www.
+  [GitHub](https://github.com/)
 - Supernova
   https://www.
 - (LineageOS) ... (Launcher)
@@ -95,17 +95,17 @@ Software is sorted in the order you should try/install them. (More or less by th
 
 ### Widgets:
 - Smartspacer
-  https://www.
+  [GitHub](https://github.com/)
 
 ### Contacts:
 - (Fossify) Contacts
-  https://www.
+  [GitHub](https://github.com/)
 - (Google) Contacts
   https://www.
 
 ### Phone:
 - (Fossify) Phone
-  https://www.
+  [GitHub](https://github.com/)
 - (Google) Phone
   https://www.
 
@@ -116,7 +116,7 @@ Software is sorted in the order you should try/install them. (More or less by th
 ### Messenger:
 - Texto
   (SMS/MMS)
-  https://github.com/Addymore/Texto
+  [GitHub](https://github.com/Addymore/Texto)
 - Discord
   https://www.
 - (Facebook) Messenger
@@ -137,17 +137,17 @@ Software is sorted in the order you should try/install them. (More or less by th
 - Libre Camera
   https://www.
 - (Fossify) Camera
-  https://github.com/FossifyOrg/Camera
+  [GitHub](https://github.com/FossifyOrg/Camera)
 - (LineageOS) (Aperture) Camera
   https://www.
 - ...
   https://www.
 - GeoTag Camera
-  https://github.com/konkomaji/geotagcamera
+  [GitHub](https://github.com/konkomaji/geotagcamera)
 
 ### Galleries:
 - (Fossify) Gallery
-  https://github.com/FossifyOrg/Gallery
+  [GitHub](https://github.com/FossifyOrg/Gallery)
 - (Google) Photos
   https://www.
 - F-Stop
@@ -179,14 +179,14 @@ Software is sorted in the order you should try/install them. (More or less by th
 
 ### File-Manager:
 - (Fossify) Files
-  https://www.
+  [GitHub](https://github.com/)
 - Material Files
-  https://github.com/zhanghai/MaterialFiles
+  [GitHub](https://github.com/zhanghai/MaterialFiles)
 - Buge Files
   [Homepage](https://bugestudio.website/files/)
-  https://github.com/BugeStudioTeam/Buge-Files
+  [GitHub](https://github.com/BugeStudioTeam/Buge-Files)
 - Amaze
-  https://www.
+  [GitHub](https://github.com/)
 - Ghost Commander
   [Homepage](https://sites.google.com/site/ghostcommander1/)
   https://sourceforge.net/projects/ghostcommander/
@@ -206,13 +206,13 @@ Software is sorted in the order you should try/install them. (More or less by th
 - GitHub (Mobile)
   [Homepage](https://www.)
 - GSYGithubApp
-  https://www.
+  [GitHub](https://github.com/)
 - Gitling
-  https://www.
+  [GitHub](https://github.com/)
 - Android Code Studio
   https://www.
 - VSCodroid
-  https://www.
+  [GitHub](https://github.com/)
 
 ### Hacking:
 - Nethunter
@@ -222,7 +222,7 @@ Software is sorted in the order you should try/install them. (More or less by th
 ### Security:
 - AFWall+
   (Root needed!)
-  https://www.
+  [GitHub](https://github.com/)
 
 ### Anti-Virus:
 - VirusTotal
@@ -239,4 +239,4 @@ Software is sorted in the order you should try/install them. (More or less by th
 
 ### Participate:
 - I2P
-  https://www.
+  [GitHub](https://github.com/)
