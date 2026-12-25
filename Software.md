@@ -43,5 +43,16 @@ Software is sorted in the order you should try/install them. (More or less by th
 - GApps
   [Homepage](https://opengapps.org/)
 
+## Apps-Collectives:
+- Fossify
+  [Homepage](https://www.fossify.org/)
+  [GitHub](https://github.com/)
+- Buge Studio Team
+  ...
+  ...
+- ...
+  ...
+  ...
+
 ## Android-Apps:
 - [Android-Apps](Android-Apps.md)
