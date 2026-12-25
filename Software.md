@@ -191,6 +191,7 @@ Software is sorted in the order you should try/install them. (More or less by th
   https://sites.google.com/site/ghostcommander1/
   https://sourceforge.net/projects/ghostcommander/
 - Total Commander
+  https://www.ghisler.com/android.htm
   https://www.
 - Files by Google
   https://www.
