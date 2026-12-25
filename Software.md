@@ -208,6 +208,16 @@ Software is sorted in the order you should try/install them. (More or less by th
 ### Office:
 - ...
 
+### Storage:
+- MEGA
+  ...
+- Dropbox
+  ...
+- (Google) Drive
+  ...
+- (Google) One
+  ...
+
 ### File-Manager:
 - (Fossify) Files
   [GitHub](https://github.com/)
