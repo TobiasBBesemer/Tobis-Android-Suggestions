@@ -1,4 +1,7 @@
-## Android-Apps:
+# Android-Apps:
+Android-Apps are sorted in the order you should try/install them. (More or less by the Spirit and the Skills you need.) 🙂
+
+## Installation
 ### Rooting & SU
 - Magisk
   (Makes Root!)
