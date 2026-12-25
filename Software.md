@@ -12,43 +12,43 @@ Software is sorted in the order you should try/install them. (More or less by th
   - Samsung & Nothing
     https://topjohnwu.github.io/Magisk/install.html
 - GrapheneOS
-  https://grapheneos.org/
+  [Homepage](https://grapheneos.org/)
   https://github.com/GrapheneOS
 - LineageOS
-  https://www.LineageOS.org
+  [Homepage](https://www.LineageOS.org)
   https://github.com/LineageOS
 - UBPorts
-  https://ubports.com/
+  [Homepage](https://ubports.com/)
 
 ## PC Tools for Rooting:
 ### Linux, Mac, Windows:
 - Google USB Driver for Windows
-  https://developer.android.com/studio/run/win-usb
+  [Homepage](https://developer.android.com/studio/run/win-usb)
 - SDK Platform-Tools
-  https://developer.android.com/tools/releases/platform-tools
+  [Homepage](https://developer.android.com/tools/releases/platform-tools)
 - odin4 for Samsung Devices for Linux
   https://github.com/Llucs/odin4
 - Odin for Windows
-  https://odindownload.com/
+  [Homepage](https://odindownload.com/)
 
 ## Apps download Pages:
 - LineageOS Apps
-  https://www.sebaubuntu.dev/lineageapps.html
+  [Homepage](https://www.sebaubuntu.dev/lineageapps.html)
 - APKPure
-  https://www.APKPure.com
+  [Homepage](https://www.APKPure.com)
 - APKMirror
-  https://www.APKMirror.com
+  [Homepage](https://www.APKMirror.com)
 - Play Store
-  https://play.google.com/
+  [Homepage](https://play.google.com/)
 - GApps
-  https://opengapps.org/
+  [Homepage](https://opengapps.org/)
 
 ## Android-Apps:
 ### Rooting & SU
 - Magisk
   (Makes Root!)
   https://github.com/topjohnwu/Magisk
-  https://topjohnwu.github.io/Magisk/
+  [Documentation](https://topjohnwu.github.io/Magisk/)
 - Shizuku
   https://github.com/RikkaApps/Shizuku
 - Dhizuku
@@ -66,19 +66,19 @@ Software is sorted in the order you should try/install them. (More or less by th
   (For OSS!)
   https://github.com/f-droid/fdroidclient
 - Play Store
-  https://play.google.com/
+  [Homepage](https://play.google.com/)
 - (Samsung) Galaxy Store
   (Works not only on Samsung-Devices!)
-  Https://www.
+  [Homepage](https://www.)
 - Nethunter Store
   (For Hacking!)
-  https://www.
+  [Homepage](https://www.)
 
 ### Installer:
 - InstallerX Revived
   https://github.com/wxxsfxyzm/InstallerX-Revived
 - APKMirror Installer (beta)
-  https://www.apkmirror.com/apk/apkmirror/apkmirror-installer-official/
+  [Homepage](https://www.apkmirror.com/apk/apkmirror/apkmirror-installer-official/)
 
 ### Launcher:
 - (Fossify) Launcher
@@ -120,7 +120,7 @@ Software is sorted in the order you should try/install them. (More or less by th
 - Discord
   https://www.
 - (Facebook) Messenger
-  https://www.
+  [Homepage](https://www.)
 - Telegram
   (Needs registration with Phone-Number!)
   https://www.
@@ -132,7 +132,7 @@ Software is sorted in the order you should try/install them. (More or less by th
 
 ### Cameras:
 - Open Camera
-  https://opencamera.org.uk/
+  [Homepage](https://opencamera.org.uk/)
   https://sourceforge.net/projects/opencamera/
 - Libre Camera
   https://www.
@@ -183,15 +183,15 @@ Software is sorted in the order you should try/install them. (More or less by th
 - Material Files
   https://github.com/zhanghai/MaterialFiles
 - Buge Files
-  https://bugestudio.website/files/
+  [Homepage](https://bugestudio.website/files/)
   https://github.com/BugeStudioTeam/Buge-Files
 - Amaze
   https://www.
 - Ghost Commander
-  https://sites.google.com/site/ghostcommander1/
+  [Homepage](https://sites.google.com/site/ghostcommander1/)
   https://sourceforge.net/projects/ghostcommander/
 - Total Commander
-  https://www.ghisler.com/android.htm
+  [Homepage](https://www.ghisler.com/android.htm)
   https://www.
 - Files by Google
   https://www.
@@ -200,11 +200,11 @@ Software is sorted in the order you should try/install them. (More or less by th
 - 7Z
   https://play.google.com/store/apps/details/7Z_Zip_7Zip_Rar_File_Manager?id=com.sociosoft.unzip
 - RAR
-  https://www.win-rar.com/rar-for-android.html
+  [Homepage](https://www.win-rar.com/rar-for-android.html)
 
 ### Development:
 - GitHub (Mobile)
-  https://www.
+  [Homepage](https://www.)
 - GSYGithubApp
   https://www.
 - Gitling
@@ -217,7 +217,7 @@ Software is sorted in the order you should try/install them. (More or less by th
 ### Hacking:
 - Nethunter
   (Root needed!)
-  https://www.
+  [Homepage](https://www.)
 
 ### Security:
 - AFWall+
@@ -229,7 +229,7 @@ Software is sorted in the order you should try/install them. (More or less by th
   https://www.
 - Kaspersky
   (Try the free 'Standard Edition'!)
-  https://www.kaspersky.de/downloads/standard
+  [Homepage](https://www.kaspersky.de/downloads/standard)
 
 ### Backup:
 - Neo
