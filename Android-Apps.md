@@ -134,6 +134,9 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
 - FFmpeg Media Encoder
   [Play Store](https://play.google.com/store/apps/details/)
 
+### Media-Players:
+- ...
+
 ## WWW
 ### Browsers:
 - Fennec
@@ -178,6 +181,9 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
 ## Socials
 - Reddit
   ...
+
+## Musics
+- ...
 
 ## Office
 ### Calculators:
