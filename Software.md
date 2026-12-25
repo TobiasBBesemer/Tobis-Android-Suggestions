@@ -132,7 +132,8 @@ Software is sorted in the order you should try/install them. (More or less by th
 
 ### Cameras:
 - Open Camera
-  https://www.
+  https://opencamera.org.uk/
+  https://sourceforge.net/projects/opencamera/
 - Libre Camera
   https://www.
 - (Fossify) Camera
