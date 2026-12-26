@@ -79,6 +79,9 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
   https://www.
 
 ### Messengers:
+- quik
+  (SMS/MMS)
+  [GitHub](https://github.com/quik-sms/quik)
 - Texto
   (SMS/MMS)
   [GitHub](https://github.com/Addymore/Texto)
