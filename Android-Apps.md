@@ -232,7 +232,7 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
   [SourceForge](https://sourceforge.net/projects/ghostcommander/)
 - Total Commander
   [Homepage](https://www.ghisler.com/android.htm)
-  [Play Store](https://play.google.com/store/apps/details/)
+  [Play Store](https://play.google.com/store/apps/details?id=com.ghisler.android.TotalCommander)
 - Files by Google
   [Homepage](https://www.)
   [Play Store](https://play.google.com/store/apps/details/)
