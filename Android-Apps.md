@@ -8,11 +8,11 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
   [GitHub](https://github.com/topjohnwu/Magisk)
   [Documentation](https://topjohnwu.github.io/Magisk/)
 - Shizuku
-  ()
+  (Shizukus Id is 2000!)
   [GitHub](https://github.com/RikkaApps/Shizuku)
   [Fork](https://github.com/thedjchi/Shizuku)
 - Dhizuku
-  ()
+  (Dhizuku is Device Administrator Permission!)
   [GitHub](https://github.com/iamr0s/Dhizuku)
 
 ### Stores:
