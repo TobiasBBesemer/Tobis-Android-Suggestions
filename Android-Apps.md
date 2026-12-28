@@ -18,6 +18,8 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
 ### Stores:
 - Komi Store
   (For GitHub-Hosted-Apps!)
+  🩵 A free, open-source app store for developers' releases on GitHub, Codeberg & Forgejo — browse, discover, and install apps with one click. Formerly GitHub Store.
+  [Homepage](https://komistore.app/)
   [GitHub](https://github.com/komi-store/komi-store)
 - ObtainX
   [GitHub](https://github.com/)
