@@ -1,5 +1,7 @@
 # Settings:
 ## Folders:
+- TubeMate
+
 ### Follow
 - Follow
 - Follow, too
