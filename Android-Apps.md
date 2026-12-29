@@ -221,6 +221,7 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
 - K-9 Mail
   [Homepage](https://k9mail.app/)
   ...
+  [Play Store](https://play.google.com/store/apps/details?id=com.fsck.k9)
 - Thunderbird
   Free Your Inbox
   Meet the leading open-source email app for Android. Enjoy complete freedom anywhere you take your smartphone.
