@@ -196,10 +196,10 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
   https://www.
 
 ## Google
-...
+- ...
 
 ## Meta
-...
+- ...
 
 ## Socials
 - Reddit
@@ -219,6 +219,7 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
 
 ### E-Mails:
 - K-9 Mail
+  [Homepage](https://k9mail.app/)
   ...
 - Thunderbird
   ...
