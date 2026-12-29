@@ -29,7 +29,7 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
   [GitHub](https://github.com/komi-store/komi-store)
 - ObtainX
   Get updates — for both Play-Store and non-Play-Store apps — straight from the source. You can track releases from GitHub, GitLab, F-Droid, APKMirror, APKPure, and more, giving you full control over how updates are discovered, downloaded, and installed.
-  [Homepage](...)
+  [Homepage](https://bikram-agarwal.github.io/)
   [GitHub](https://github.com/bikram-agarwal/ObtainX)
 - Obtainium
   Get Android app updates straight from the source.
