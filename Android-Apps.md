@@ -46,7 +46,9 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
   [Homepage](https://www.APKPure.com)
   [APKPure](https://apkpure.com/apkpure/com.apkpure.aegon)
 - (Google) Play Store
+  Google Play Store is a digital marketplace app that connects Android users with apps, games, movies, TV, and books.
   [Homepage](https://play.google.com/)
+  [APKPure](https://apkpure.com/google-play-store-app/com.android.vending)
 - (Samsung) Galaxy Store
   (Works not only on Samsung-Devices!)
   [Homepage](https://www.)
