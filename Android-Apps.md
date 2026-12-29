@@ -219,8 +219,10 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
 
 ### E-Mails:
 - K-9 Mail
-  [Homepage](https://k9mail.app/)
   ...
+  [Homepage](https://k9mail.app/)
+  [GitHub](...)
+  [F-Droid](https://f-droid.org/packages/com.fsck.k9/)
   [Play Store](https://play.google.com/store/apps/details?id=com.fsck.k9)
 - Thunderbird
   Free Your Inbox
