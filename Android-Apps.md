@@ -12,8 +12,10 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
 - Shizuku
   (Shizukus Id is 2000!)
   Using system APIs directly with adb/root privileges from normal apps through a Java process started with app_process.
+  [Homepage](https://shizuku.rikka.app/)
   [GitHub](https://github.com/RikkaApps/Shizuku)
   [Fork](https://github.com/thedjchi/Shizuku)
+  [Documentation](https://shizuku.rikka.app/)
 - Dhizuku
   (Dhizuku is Device Administrator Permission!)
   [GitHub](https://github.com/iamr0s/Dhizuku)
