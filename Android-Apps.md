@@ -42,9 +42,9 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
   [Homepage](https://f-droid.org/)
   [GitHub](https://github.com/f-droid/fdroidclient)
 - APKPure
-  ...
+  APKPure is an Android app store that helps you discover, download, and update apps and games worldwide.
   [Homepage](https://www.APKPure.com)
-  [APKPure](https://apkpure.com/en/apkpure/com.apkpure.aegon/)
+  [APKPure](https://apkpure.com/apkpure/com.apkpure.aegon)
 - Play Store
   [Homepage](https://play.google.com/)
 - (Samsung) Galaxy Store
