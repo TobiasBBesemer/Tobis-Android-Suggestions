@@ -28,7 +28,8 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
   [Homepage](https://komistore.app/)
   [GitHub](https://github.com/komi-store/komi-store)
 - ObtainX
-  [GitHub](https://github.com/)
+  
+  [GitHub](https://github.com/bikram-agarwal/ObtainX)
 - Obtainium
   [GitHub](https://github.com/)
 - F-Droid
