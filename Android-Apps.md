@@ -38,8 +38,8 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
 - F-Droid
   (For OSS!)
   Your trusted home for Free and Open Source Mobile Apps
-  F-Droid is the app distribution ecosystem for Android where your user freedom comes first. Discover our app store, explore the world of free and open source (FOSS) apps 
-  [Homepage](https://www.)
+  F-Droid is the app distribution ecosystem for Android where your user freedom comes first. Discover our app store and explore the world of free and open source (FOSS) apps.
+  [Homepage](https://f-droid.org/)
   [GitHub](https://github.com/f-droid/fdroidclient)
 - APKPure
   [Homepage](https://www.APKPure.com)
