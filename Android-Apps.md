@@ -52,6 +52,10 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
 - (Samsung) Galaxy Store
   (Works not only on Samsung-Devices!)
   [Homepage](https://www.)
+- (HUAWEI) AppGallery
+  (Works not only on HUAWEI-Devices!)
+  ...
+  ...
 - Nethunter Store
   (For Hacking!)
   [Homepage](https://www.)
