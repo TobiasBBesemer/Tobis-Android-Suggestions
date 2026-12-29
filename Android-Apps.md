@@ -249,7 +249,7 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
   ...
 
 ## Tools
-### File-Managers:
+### Files-Managers:
 - (Fossify) Files
   [GitHub](https://github.com/)
 - Material Files
@@ -277,6 +277,12 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
 - RAR
   [Homepage](https://www.win-rar.com/rar-for-android.html)
   [Play Store](https://play.google.com/store/apps/details/)
+
+### Apps-Managers:
+- Buge Apps
+  ...
+- SD Maid
+  [GitHub](https://github.com/d4rken-org/sdmaid-se)
 
 ### Security:
 - AFWall+
