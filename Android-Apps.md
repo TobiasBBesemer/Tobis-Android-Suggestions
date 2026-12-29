@@ -5,6 +5,8 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
 ### Rooting & SU:
 - Magisk
   (Makes Root!)
+  The Magic Mask for Android
+  [Homepage](https://topjohnwu.github.io/Magisk/)
   [GitHub](https://github.com/topjohnwu/Magisk)
   [Documentation](https://topjohnwu.github.io/Magisk/)
 - Shizuku
