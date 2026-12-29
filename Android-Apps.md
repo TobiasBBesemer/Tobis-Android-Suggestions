@@ -45,7 +45,7 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
   APKPure is an Android app store that helps you discover, download, and update apps and games worldwide.
   [Homepage](https://www.APKPure.com)
   [APKPure](https://apkpure.com/apkpure/com.apkpure.aegon)
-- Play Store
+- (Google) Play Store
   [Homepage](https://play.google.com/)
 - (Samsung) Galaxy Store
   (Works not only on Samsung-Devices!)
