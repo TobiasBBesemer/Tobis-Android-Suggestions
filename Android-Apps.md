@@ -40,8 +40,6 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
   [GitHub](https://github.com/f-droid/fdroidclient)
 - APKPure
   [Homepage](https://www.APKPure.com)
-- APKMirror
-  [Homepage](https://www.APKMirror.com)
 - Play Store
   [Homepage](https://play.google.com/)
 - (Samsung) Galaxy Store
