@@ -18,6 +18,7 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
   [Documentation](https://shizuku.rikka.app/)
 - Dhizuku
   (Dhizuku is Device Administrator Permission!)
+  A tool that can share DeviceOwner permissions to other application.
   [GitHub](https://github.com/iamr0s/Dhizuku)
 
 ### Stores:
