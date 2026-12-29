@@ -219,9 +219,9 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
 
 ### E-Mails:
 - K-9 Mail
-  ...
+  K-9 Mail is a free, customizable email app that brings all your accounts together in one inbox.
   [Homepage](https://k9mail.app/)
-  [GitHub](...)
+  [GitHub](https://github.com/k9mail)
   [F-Droid](https://f-droid.org/packages/com.fsck.k9/)
   [Play Store](https://play.google.com/store/apps/details?id=com.fsck.k9)
 - Thunderbird
