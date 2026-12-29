@@ -1,11 +1,31 @@
 # Settings:
 ## Folders:
-- TubeMate
+### TubeMate:
+...
 
+## Stores:
+### ObtainX:
+...
+
+### Obtainium:
+...
+
+### F...
+...
+
+### F-Droid:
+...
+
+## Follow
 ### Follow
-- Follow
-- Follow, too
+### Follow, too
 
+## Follow, 2
+### Follow
 ### Follow, 2
-- Follow
-- Follow, 2
+
+## Play Store:
+### Betas:
+- ...
+- ...
+- ...
