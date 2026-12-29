@@ -222,7 +222,7 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
   [Homepage](https://k9mail.app/)
   ...
 - Thunderbird
-  ...
+  Free Your Inbox
   [Homepage](https://thunderbird.net/mobile)
   [GitHub](https://github.com/thunderbird/thunderbird-android)
   [F-Droid](https://f-droid.org/packages/net.thunderbird.android)
