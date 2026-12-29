@@ -218,10 +218,14 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
   [GitHub](https://github.com/Xed-Editor/Xed-Editor)
 
 ### E-Mails:
-- K9
+- K-9 Mail
+  ...
 - Thunderbird
+  ...
 - FairEmail
-- (Google) GMail
+  ...
+- (Google) Gmail
+  ...
 
 ### Calendars:
 - Star
