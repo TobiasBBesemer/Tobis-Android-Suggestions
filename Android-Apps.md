@@ -31,7 +31,7 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
   Get app updates straight from the source. Track releases from GitHub, F-Droid, APKMirror, APKPure etc., with full control over how updates are discovered, and installed.
   [GitHub](https://github.com/bikram-agarwal/ObtainX)
 - Obtainium
-  [GitHub](https://github.com/)
+  [GitHub](https://github.com/ImranR98/Obtainium)
 - F-Droid
   (For OSS!)
   [Homepage](https://www.)
