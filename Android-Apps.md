@@ -210,14 +210,22 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
 
 ## Office
 ### Calculators:
-- ...
+- Buge
+- (Google)
 
 ### Texts:
 - Xed Editor
   [GitHub](https://github.com/Xed-Editor/Xed-Editor)
 
+### E-Mails:
+- K9
+- Thunderbird
+- FairEmail
+- (Google) GMail
+
 ### Calendars:
-- ...
+- Star
+- (Google)
 
 ## Storages
 - MEGA
