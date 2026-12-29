@@ -28,7 +28,7 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
   [Homepage](https://komistore.app/)
   [GitHub](https://github.com/komi-store/komi-store)
 - ObtainX
-  Get Android app updates straight from the source. And install it any way you want.
+  Get app updates straight from the source. Track releases from GitHub, F-Droid, APKMirror, APKPure etc., with full control over how updates are discovered, and installed.
   [GitHub](https://github.com/bikram-agarwal/ObtainX)
 - Obtainium
   [GitHub](https://github.com/)
