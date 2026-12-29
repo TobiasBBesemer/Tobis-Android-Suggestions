@@ -223,6 +223,7 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
   ...
 - Thunderbird
   Free Your Inbox
+  Meet the leading open-source email app for Android. Enjoy complete freedom anywhere you take your smartphone.
   [Homepage](https://thunderbird.net/mobile)
   [GitHub](https://github.com/thunderbird/thunderbird-android)
   [F-Droid](https://f-droid.org/packages/net.thunderbird.android)
