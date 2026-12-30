@@ -280,6 +280,10 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
 - Total Commander
   [Homepage](https://www.ghisler.com/android.htm)
   [Play Store](https://play.google.com/store/apps/details?id=com.ghisler.android.TotalCommander)
+- Amaze (File) Utilities
+  ...
+  [Homepage](https://teamamaze.xyz/)
+  [GitHub](https://github.com/TeamAmaze/AmazeFileUtilities)
 - Files by Google
   [Homepage](https://www.)
   [Play Store](https://play.google.com/store/apps/details/)
