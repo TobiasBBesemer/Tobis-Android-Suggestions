@@ -40,7 +40,7 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
   Get Android app updates straight from the source.
   [Homepage](https://obtainium.imranr.dev/)
   [GitHub](https://github.com/ImranR98/Obtainium)
-- ObtainX
+- ObtainX `(Power-User Solution!)`
   Get updates — for both Play-Store and non-Play-Store apps — straight from the source. You can track releases from GitHub, GitLab, F-Droid, APKMirror, APKPure, and more, giving you full control over how updates are discovered, downloaded, and installed.
   [Homepage](https://bikram-agarwal.github.io/)
   [GitHub](https://github.com/bikram-agarwal/ObtainX)
@@ -70,7 +70,7 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
   [Homepage](https://www.)
 
 ### Installers:
-- InstallerX Revived
+- InstallerX Revived `(Power-User Solution!)`
   [GitHub](https://github.com/wxxsfxyzm/InstallerX-Revived)
 - APKMirror Installer (beta)
   [Homepage](https://www.apkmirror.com/apk/apkmirror/apkmirror-installer-official/)
@@ -82,7 +82,7 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
   [GitHub](https://github.com/)
 - Lawnchair (Launcher)
   [GitHub](https://github.com/)
-- Supernova `**(Top Pick!)**`
+- Supernova `**(Top Pick!)**` `(Power-User Solution!)`
   https://www.
 - (LineageOS) ... (Launcher)
   https://www.
@@ -91,21 +91,21 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
   https://www.
 
 ### Widgets:
-- Smartspacer `**(Top Pick!)**`
+- Smartspacer `**(Top Pick!)**` `(Power-User Solution!)`
   [GitHub](https://github.com/)
 
 ## Communication
 ### Contacts:
 - (Fossify) Contacts `**(Top Pick!)**` `(Best Spirit!)`
   [GitHub](https://github.com/)
-- (Google) Contacts `**(Top Pick!)**` `(Easiest Solution!)`
+- (Google) Contacts `**(Top Pick!)**` `(Easiest Solution!)` `(Power-User Solution!)`
   [Homepage](https://www.)
   [Play Store](https://play.google.com/store/apps/details/)
 
 ### Phones:
 - (Fossify) Phone `**(Top Pick!)**` `(Best Spirit!)`
   [GitHub](https://github.com/)
-- (Google) Phone `**(Top Pick!)**` `(Easiest Solution!)`
+- (Google) Phone `**(Top Pick!)**` `(Easiest Solution!)` `(Power-User Solution!)`
   [Homepage](https://www.)
   [Play Store](https://play.google.com/store/apps/details/)
 
@@ -123,10 +123,10 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
 - Discord
   [Homepage](https://www.)
   [Play Store](https://play.google.com/store/apps/details/)
-- (Facebook) Messenger `**(Top Pick!)**` `(Easiest Solution!)`
+- (Facebook) Messenger `**(Top Pick!)**` `(Easiest Solution!)` `(Power-User Solution!)`
   [Homepage](https://www.)
   [Play Store](https://play.google.com/store/apps/details/)
-- Telegram `**(Top Pick!)**` `(Best Spirit!)`
+- Telegram `**(Top Pick!)**` `(Best Spirit!)` `(Power-User Solution!)`
   `(Needs registration with Phone-Number!)`
   [Homepage](https://www.)
   [Play Store](https://play.google.com/store/apps/details/)
@@ -152,14 +152,14 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
   [GitHub](https://github.com/konkomaji/geotagcamera)
 - (LineageOS) (Aperture) Camera
   https://www.
-- (Google) Camera `**(Top Pick!)**` `(Easiest Solution!)`
+- (Google) Camera `**(Top Pick!)**` `(Easiest Solution!)` `(Power-User Solution!)`
   [Homepage](https://www.)
   [Play Store](https://play.google.com/store/apps/details/)
 
 ### Galleries:
 - (Fossify) Gallery `**(Top Pick!)**` `(Best Spirit!)`
   [GitHub](https://github.com/FossifyOrg/Gallery)
-- F-Stop
+- F-Stop `(Power-User Solution!)`
   (Try the free 'Standard Edition'!)
   [Homepage](https://www.)
   [Play Store](https://play.google.com/store/apps/details/)
@@ -168,13 +168,13 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
   [Play Store](https://play.google.com/store/apps/details/)
 
 ### Medias-Tools:
-- Image Toolbox
+- Image Toolbox `(Power-User Solution!)`
   [GitHub](https://github.com/T8RIN/ImageToolbox)
 - FFmpeg Media Encoder
   [Play Store](https://play.google.com/store/apps/details/)
 
 ### Medias-Players:
-- foobar2000 `(Best Spirit!)`
+- foobar2000 `(Best Spirit!)` `(Power-User Solution!)`
   ...
 - VLC
   ...
@@ -190,7 +190,7 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
 - Firefox Beta
   [Homepage](https://www.)
   [Play Store](https://play.google.com/store/apps/details/)
-- Firefox Nightly for Developers
+- Firefox Nightly for Developers `(Power-User Solution!)`
   [Homepage](https://www.)
   [Play Store](https://play.google.com/store/apps/details?id=org.mozilla.fenix)
 - Chrome `(Easiest Solution!)`
@@ -209,6 +209,7 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
 ## Concerns
 ### AIs:
 - ... `(Easiest Solution!)`
+- ... `(Power-User Solution!)`
 - Claude by Anthropic
   Homepage
   [Play Store](https://play.google.com/store/apps/details?id=com.anthropic.claude)
@@ -219,23 +220,25 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
 - ...
 
 ## Meta
+- ... `(Power-User Solution!)`
+- ... `(Power-User Solution!)`
 - ...
 
 ## Socials
-- Reddit `(Best Spirit!)`
+- Reddit `(Best Spirit!)` `(Power-User Solution!)`
   ...
 
 ## Musics
 - ... `(Best Spirit!)`
-- ... `(Easiest Solution!)`
+- ... `(Easiest Solution!)` `(Power-User Solution!)`
 
 ## Office
 ### Calculators:
-- Buge Calculator `(Best Spirit!)`
+- Buge Calculator `(Best Spirit!)` `(Power-User Solution!)`
 - (Google) Calculator `(Easiest Solution!)`
 
 ### Texts:
-- Xed Editor
+- Xed Editor `(Power-User Solution!)`
   [GitHub](https://github.com/Xed-Editor/Xed-Editor)
 
 ### E-Mails:
@@ -254,16 +257,16 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
   [Play Store](https://play.google.com/store/apps/details?id=net.thunderbird.android)
 - FairEmail
   ...
-- (Google) Gmail `(Easiest Solution!)`
+- (Google) Gmail `(Easiest Solution!)` `(Power-User Solution!)`
   ...
 
 ### Calendars:
 - Etar `(Best Spirit!)`
 - Star
-- (Google) Calendar `(Easiest Solution!)`
+- (Google) Calendar `(Easiest Solution!)` `(Power-User Solution!)`
 
 ## Storages
-- MEGA `(Best Spirit!)`
+- MEGA `(Best Spirit!)` `(Power-User Solution!)`
   ...
 - Dropbox
   ...
@@ -288,7 +291,7 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
 - Ghost Commander
   [Homepage](https://sites.google.com/site/ghostcommander1/)
   [SourceForge](https://sourceforge.net/projects/ghostcommander/)
-- Total Commander
+- Total Commander `(Power-User Solution!)`
   [Homepage](https://www.ghisler.com/android.htm)
   [Play Store](https://play.google.com/store/apps/details?id=com.ghisler.android.TotalCommander)
 - Amaze (File) Utilities
@@ -302,14 +305,14 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
 ### Packers:
 - 7Z `(Best Spirit!)`
   [Play Store](https://play.google.com/store/apps/details/7Z_Zip_7Zip_Rar_File_Manager?id=com.sociosoft.unzip)
-- RAR
+- RAR `(Power-User Solution!)`
   [Homepage](https://www.win-rar.com/rar-for-android.html)
   [Play Store](https://play.google.com/store/apps/details/)
 
 ### Apps-Managers:
 - Buge Apps `(Best Spirit!)`
   ...
-- SD Maid
+- SD Maid `(Power-User Solution!)`
   [GitHub](https://github.com/d4rken-org/sdmaid-se)
 
 ### Security:
@@ -318,25 +321,25 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
   [GitHub](https://github.com/)
 
 ### Anti-Viruses:
-- VirusTotal `(Best Spirit!)`
+- VirusTotal `(Best Spirit!)` `(Power-User Solution!)`
   [Play Store](https://play.google.com/store/apps/details/)
 - Kaspersky `(Easiest Solution!)`
   (Try the free 'Standard Edition'!)
   [Homepage](https://www.kaspersky.de/downloads/standard)
 
 ### Backups:
-- Neo `(Best Spirit!)`
+- Neo `(Best Spirit!)` `(Power-User Solution!)`
   https://www.
 - ...
   [Play Store](https://play.google.com/store/apps/details/)
 
 ## Development
-- GitHub (Mobile) `(Best Spirit!)`
+- GitHub (Mobile) `(Best Spirit!)` `(Power-User Solution!)`
   [Homepage](https://www.)
   [Play Store](https://play.google.com/store/apps/details/)
 - GSYGithubApp
   [GitHub](https://github.com/)
-- Gitling
+- Gitling `(Power-User Solution!)`
   [GitHub](https://github.com/)
 - Android Code Studio
   https://www.
@@ -344,12 +347,12 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
   [GitHub](https://github.com/)
 
 ## Participate
-- I2P `(Best Spirit!)`
+- I2P `(Best Spirit!)` `(Power-User Solution!)`
   [GitHub](https://github.com/)
   [Play Store](https://play.google.com/store/apps/details/)
 
 ## Hacking
-- Nethunter
+- Nethunter `(Power-User Solution!)`
   (Root needed!)
   [Homepage](https://www.)
 - Nethunter Terminal `(Best Spirit!)`
