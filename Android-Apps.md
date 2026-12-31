@@ -27,9 +27,9 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
   - 🩵 A free, open-source app store for developers' releases on GitHub, Codeberg & Forgejo — browse, discover, and install apps with one click. Formerly GitHub Store.
   - [Homepage](https://komistore.app/)
   - [GitHub](https://github.com/komi-store/komi-store)
-- ... `(Top Pick!)` `(Power-User Solution!)`
+- RepoStore `(Top Pick!)` `(Power-User Solution!)`
   - `(For GitHub-Hosted-Apps!)`
-  - ...
+  - Explore apps published on GitHub, view release details, and install APKs instantly — all in one place. Developed using pure Kotlin, optimized for modern Android devices.
   - [Homepage]()
   - [GitHub](https://github.com/samyak2403/RepoStore)
 - F-Droid `(Top Pick!)`
