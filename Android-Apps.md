@@ -4,72 +4,72 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
 ## Installation
 ### Rooting & SU:
 - Magisk `(Top Pick!)` `(Best Spirit!)` `(Expert Solution!)`
-  `(Makes Root!)`
-  The Magic Mask for Android
-  [Homepage](https://topjohnwu.github.io/Magisk/)
-  [GitHub](https://github.com/topjohnwu/Magisk)
-  [Documentation](https://topjohnwu.github.io/Magisk/)
+  - `(Makes Root!)`
+  - The Magic Mask for Android
+  - [Homepage](https://topjohnwu.github.io/Magisk/)
+  - [GitHub](https://github.com/topjohnwu/Magisk)
+  - [Documentation](https://topjohnwu.github.io/Magisk/)
 - Shizuku `(Top Pick!)` `(Power-User Solution!)`
-  `(Shizukus Id is 2000!)`
-  Using system APIs directly with adb/root privileges from normal apps through a Java process started with app_process.
-  [Homepage](https://shizuku.rikka.app/)
-  [GitHub](https://github.com/RikkaApps/Shizuku)
-  [Fork](https://github.com/thedjchi/Shizuku)
-  [Documentation](https://shizuku.rikka.app/)
+  - `(Shizukus Id is 2000!)`
+  - Using system APIs directly with adb/root privileges from normal apps through a Java process started with app_process.
+  - [Homepage](https://shizuku.rikka.app/)
+  - [GitHub](https://github.com/RikkaApps/Shizuku)
+  - [Fork](https://github.com/thedjchi/Shizuku)
+  - [Documentation](https://shizuku.rikka.app/)
 - Dhizuku
-  `(Dhizuku is Device Administrator Permission!)`
-  A tool that can share DeviceOwner permissions to other application.
-  [GitHub](https://github.com/iamr0s/Dhizuku)
+  - `(Dhizuku is Device Administrator Permission!)`
+  - A tool that can share DeviceOwner permissions to other application.
+  - [GitHub](https://github.com/iamr0s/Dhizuku)
 
 ### Stores:
 - Komi Store `(Top Pick!)` `(Best Spirit!)` `(Expert Solution!)`
-  `(For GitHub-Hosted-Apps!)`
-  🩵 A free, open-source app store for developers' releases on GitHub, Codeberg & Forgejo — browse, discover, and install apps with one click. Formerly GitHub Store.
-  [Homepage](https://komistore.app/)
-  [GitHub](https://github.com/komi-store/komi-store)
+  - `(For GitHub-Hosted-Apps!)`
+  - 🩵 A free, open-source app store for developers' releases on GitHub, Codeberg & Forgejo — browse, discover, and install apps with one click. Formerly GitHub Store.
+  - [Homepage](https://komistore.app/)
+  - [GitHub](https://github.com/komi-store/komi-store)
 - F-Droid `(Top Pick!)`
-  `(For OSS!)`
-  Your trusted home for Free and Open Source Mobile Apps
-  F-Droid is the app distribution ecosystem for Android where your user freedom comes first. Discover our app store and explore the world of free and open source (FOSS) apps.
-  [Homepage](https://f-droid.org/)
-  [GitHub](https://github.com/f-droid/fdroidclient)
+  - `(For OSS!)`
+  - Your trusted home for Free and Open Source Mobile Apps
+  - F-Droid is the app distribution ecosystem for Android where your user freedom comes first. Discover our app store and explore the world of free and open source (FOSS) apps.
+  - [Homepage](https://f-droid.org/)
+  - [GitHub](https://github.com/f-droid/fdroidclient)
 - Droid-ify `(Power-User Solution!)`
-  Clutterfree F-Droid Client
-  Browse and install open-source apps from F-Droid repositories with a clean, modern interface. 
-  [Homepage](https://droidify.app/)
-  [GitHub](https://github.com/Droid-ify/client)
+  - Clutterfree F-Droid Client
+  - Browse and install open-source apps from F-Droid repositories with a clean, modern interface. 
+  - [Homepage](https://droidify.app/)
+  - [GitHub](https://github.com/Droid-ify/client)
 - Obtainium
-  Get Android app updates straight from the source.
-  [Homepage](https://obtainium.imranr.dev/)
-  [GitHub](https://github.com/ImranR98/Obtainium)
+  - Get Android app updates straight from the source.
+  - [Homepage](https://obtainium.imranr.dev/)
+  - [GitHub](https://github.com/ImranR98/Obtainium)
 - ObtainX `(Power-User Solution!)`
-  Get updates — for both Play-Store and non-Play-Store apps — straight from the source. You can track releases from GitHub, GitLab, F-Droid, APKMirror, APKPure, and more, giving you full control over how updates are discovered, downloaded, and installed.
-  [Homepage](https://bikram-agarwal.github.io/)
-  [GitHub](https://github.com/bikram-agarwal/ObtainX)
+  - Get updates — for both Play-Store and non-Play-Store apps — straight from the source. You can track releases from GitHub, GitLab, F-Droid, APKMirror, APKPure, and more, giving you full control over how updates are discovered, downloaded, and installed.
+  - [Homepage](https://bikram-agarwal.github.io/)
+  - [GitHub](https://github.com/bikram-agarwal/ObtainX)
 - ...
-  Search hundreds of thousands of free apps and games — direct downloads, published by an open community.
-  https://appteka.store/
-  ...
+  - Search hundreds of thousands of free apps and games — direct downloads, published by an open community.
+  - [Homepage](https://appteka.store/)
+  - ...
 - APKPure
-  APKPure is an Android app store that helps you discover, download, and update apps and games worldwide.
-  [Homepage](https://www.APKPure.com)
-  [APKPure](https://apkpure.com/apkpure/com.apkpure.aegon)
+  - APKPure is an Android app store that helps you discover, download, and update apps and games worldwide.
+  - [Homepage](https://www.APKPure.com)
+  - [APKPure](https://apkpure.com/apkpure/com.apkpure.aegon)
 - Aurora
-  ...
+  - ...
 - (Google) Play Store `(Top Pick!)` `(Easiest Solution!)`
-  Google Play Store is a digital marketplace app that connects Android users with apps, games, movies, TV, and books.
-  [Homepage](https://play.google.com/)
-  [APKPure](https://apkpure.com/google-play-store-app/com.android.vending)
+  - Google Play Store is a digital marketplace app that connects Android users with apps, games, movies, TV, and books.
+  - [Homepage](https://play.google.com/)
+  - [APKPure](https://apkpure.com/google-play-store-app/com.android.vending)
 - (Samsung) Galaxy Store
-  (Works not only on Samsung-Devices!)
-  [Homepage](https://www.)
+  - (Works not only on Samsung-Devices!)
+  - [Homepage](https://www.)
 - (HUAWEI) AppGallery
-  (Works not only on HUAWEI-Devices!)
-  ...
-  ...
+  - (Works not only on HUAWEI-Devices!)
+  - ...
+  - ...
 - Nethunter Store `(Top Pick!)` `(Expert Solution!)`
-  `(For Hacking!)`
-  [Homepage](https://www.)
+  - `(For Hacking!)`
+  - [Homepage](https://www.)
 
 ### Installers:
 - InstallerX Revived `(Power-User Solution!)`
