@@ -165,7 +165,7 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
   (Try the free 'Standard Edition'!)
   [Homepage](https://www.)
   [Play Store](https://play.google.com/store/apps/details/)
-- (Google) Photos `**(Top Pick!)**` `(Easiest Solution!)`
+- (Google) Photos `(Top Pick!)` `(Easiest Solution!)`
   [Homepage](https://www.)
   [Play Store](https://play.google.com/store/apps/details/)
 
@@ -174,6 +174,8 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
   [GitHub](https://github.com/T8RIN/ImageToolbox)
 - FFmpeg Media Encoder `(Expert Solution!)`
   [Play Store](https://play.google.com/store/apps/details/)
+- TubeMate `(Top Pick!)` `(Power-User Solution!)`
+  ...
 
 ### Medias-Players:
 - foobar2000 `(Best Spirit!)` `(Power-User Solution!)`
