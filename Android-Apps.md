@@ -77,7 +77,7 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
 
 ## Desktop
 ### Launchers:
-- (Fossify) Launcher `**(Top Pick!)**`
+- (Fossify) Launcher `**(Top Pick!)**` `(Best Spirit!)`
   [Homepage](https://www.fossify.org/)
   [GitHub](https://github.com/)
 - Lawnchair (Launcher)
@@ -96,14 +96,14 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
 
 ## Communication
 ### Contacts:
-- (Fossify) Contacts `**(Top Pick!)**`
+- (Fossify) Contacts `**(Top Pick!)**` `(Best Spirit!)`
   [GitHub](https://github.com/)
 - (Google) Contacts `**(Top Pick!)**` `(Easiest Solution!)`
   [Homepage](https://www.)
   [Play Store](https://play.google.com/store/apps/details/)
 
 ### Phones:
-- (Fossify) Phone `**(Top Pick!)**`
+- (Fossify) Phone `**(Top Pick!)**` `(Best Spirit!)`
   [GitHub](https://github.com/)
 - (Google) Phone `**(Top Pick!)**` `(Easiest Solution!)`
   [Homepage](https://www.)
@@ -126,7 +126,7 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
 - (Facebook) Messenger `**(Top Pick!)**` `(Easiest Solution!)`
   [Homepage](https://www.)
   [Play Store](https://play.google.com/store/apps/details/)
-- Telegram `**(Top Pick!)**`
+- Telegram `**(Top Pick!)**` `(Best Spirit!)`
   `(Needs registration with Phone-Number!)`
   [Homepage](https://www.)
   [Play Store](https://play.google.com/store/apps/details/)
@@ -141,7 +141,7 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
 ### Cameras:
 - (Fossify) Camera
   [GitHub](https://github.com/FossifyOrg/Camera)
-- Open Camera `**(Top Pick!)**`
+- Open Camera `**(Top Pick!)**` `(Best Spirit!)`
   [Homepage](https://opencamera.org.uk/)
   [SourceForge](https://sourceforge.net/projects/opencamera/)
 - Libre Camera
@@ -157,7 +157,7 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
   [Play Store](https://play.google.com/store/apps/details/)
 
 ### Galleries:
-- (Fossify) Gallery `**(Top Pick!)**`
+- (Fossify) Gallery `**(Top Pick!)**` `(Best Spirit!)`
   [GitHub](https://github.com/FossifyOrg/Gallery)
 - F-Stop
   (Try the free 'Standard Edition'!)
@@ -174,7 +174,7 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
   [Play Store](https://play.google.com/store/apps/details/)
 
 ### Medias-Players:
-- foobar2000
+- foobar2000 `(Best Spirit!)`
   ...
 - VLC
   ...
@@ -182,7 +182,7 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
 
 ## WWW
 ### Browsers:
-- Fennec
+- Fennec `(Best Spirit!)`
   https://www.
 - Firefox
   [Homepage](https://www.)
@@ -222,16 +222,16 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
 - ...
 
 ## Socials
-- Reddit
+- Reddit `(Best Spirit!)`
   ...
 
 ## Musics
-- ...
+- ... `(Best Spirit!)`
 - ... `(Easiest Solution!)`
 
 ## Office
 ### Calculators:
-- Buge Calculator
+- Buge Calculator `(Best Spirit!)`
 - (Google) Calculator `(Easiest Solution!)`
 
 ### Texts:
@@ -239,7 +239,7 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
   [GitHub](https://github.com/Xed-Editor/Xed-Editor)
 
 ### E-Mails:
-- K-9 Mail
+- K-9 Mail `(Best Spirit!)`
   K-9 Mail is a free, customizable email app that brings all your accounts together in one inbox.
   [Homepage](https://k9mail.app/)
   [GitHub](https://github.com/k9mail)
@@ -258,12 +258,12 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
   ...
 
 ### Calendars:
-- Etar
+- Etar `(Best Spirit!)`
 - Star
 - (Google) Calendar `(Easiest Solution!)`
 
 ## Storages
-- MEGA
+- MEGA `(Best Spirit!)`
   ...
 - Dropbox
   ...
@@ -278,7 +278,7 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
   [GitHub](https://github.com/)
 - Material Files
   [GitHub](https://github.com/zhanghai/MaterialFiles)
-- Buge Files
+- Buge Files `(Best Spirit!)`
   [Homepage](https://bugestudio.website/files/)
   [GitHub](https://github.com/BugeStudioTeam/Buge-Files)
 - Amaze
@@ -300,38 +300,38 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
   [Play Store](https://play.google.com/store/apps/details/)
 
 ### Packers:
-- 7Z
+- 7Z `(Best Spirit!)`
   [Play Store](https://play.google.com/store/apps/details/7Z_Zip_7Zip_Rar_File_Manager?id=com.sociosoft.unzip)
 - RAR
   [Homepage](https://www.win-rar.com/rar-for-android.html)
   [Play Store](https://play.google.com/store/apps/details/)
 
 ### Apps-Managers:
-- Buge Apps
+- Buge Apps `(Best Spirit!)`
   ...
 - SD Maid
   [GitHub](https://github.com/d4rken-org/sdmaid-se)
 
 ### Security:
-- AFWall+
+- AFWall+ `(Best Spirit!)`
   (Root needed!)
   [GitHub](https://github.com/)
 
 ### Anti-Viruses:
-- VirusTotal
+- VirusTotal `(Best Spirit!)`
   [Play Store](https://play.google.com/store/apps/details/)
 - Kaspersky `(Easiest Solution!)`
   (Try the free 'Standard Edition'!)
   [Homepage](https://www.kaspersky.de/downloads/standard)
 
 ### Backups:
-- Neo
+- Neo `(Best Spirit!)`
   https://www.
 - ...
   [Play Store](https://play.google.com/store/apps/details/)
 
 ## Development
-- GitHub (Mobile)
+- GitHub (Mobile) `(Best Spirit!)`
   [Homepage](https://www.)
   [Play Store](https://play.google.com/store/apps/details/)
 - GSYGithubApp
@@ -344,7 +344,7 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
   [GitHub](https://github.com/)
 
 ## Participate
-- I2P
+- I2P `(Best Spirit!)`
   [GitHub](https://github.com/)
   [Play Store](https://play.google.com/store/apps/details/)
 
@@ -352,7 +352,7 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
 - Nethunter
   (Root needed!)
   [Homepage](https://www.)
-- Nethunter Terminal
+- Nethunter Terminal `(Best Spirit!)`
   (Root needed!)
   ...
 - ...
