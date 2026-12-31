@@ -30,7 +30,7 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
 - RepoStore `(Top Pick!)` `(Power-User Solution!)`
   - `(For GitHub-Hosted-Apps!)`
   - Explore apps published on GitHub, view release details, and install APKs instantly — all in one place. Developed using pure Kotlin, optimized for modern Android devices.
-  - [Homepage]()
+  - [Homepage](https://repostore.in/)
   - [GitHub](https://github.com/samyak2403/RepoStore)
 - F-Droid `(Top Pick!)`
   - `(For OSS!)`
