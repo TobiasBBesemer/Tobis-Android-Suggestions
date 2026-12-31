@@ -33,8 +33,10 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
   F-Droid is the app distribution ecosystem for Android where your user freedom comes first. Discover our app store and explore the world of free and open source (FOSS) apps.
   [Homepage](https://f-droid.org/)
   [GitHub](https://github.com/f-droid/fdroidclient)
-- Droid-ify
-  ...
+- Droid-ify `(Power-User Solution!)`
+  Clutterfree F-Droid Client
+  Browse and install open-source apps from F-Droid repositories with a clean, modern interface. 
+  [Homepage](https://droidify.app/)
   [GitHub](https://github.com/Droid-ify/client)
 - Obtainium
   Get Android app updates straight from the source.
