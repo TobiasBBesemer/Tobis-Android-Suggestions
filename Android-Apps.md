@@ -3,13 +3,13 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
 
 ## Installation
 ### Rooting & SU:
-- Magisk `(Top Pick!)`
+- Magisk `(Top Pick!)` `(Best Spirit!)` `(Expert Solution!)`
   `(Makes Root!)`
   The Magic Mask for Android
   [Homepage](https://topjohnwu.github.io/Magisk/)
   [GitHub](https://github.com/topjohnwu/Magisk)
   [Documentation](https://topjohnwu.github.io/Magisk/)
-- Shizuku `**(Top Pick!)**`
+- Shizuku `(Top Pick!)` `(Power-User Solution!)`
   `(Shizukus Id is 2000!)`
   Using system APIs directly with adb/root privileges from normal apps through a Java process started with app_process.
   [Homepage](https://shizuku.rikka.app/)
@@ -22,12 +22,12 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
   [GitHub](https://github.com/iamr0s/Dhizuku)
 
 ### Stores:
-- Komi Store `**(Top Pick!)**`
+- Komi Store `(Top Pick!)` `(Best Spirit!)`
   `(For GitHub-Hosted-Apps!)`
   🩵 A free, open-source app store for developers' releases on GitHub, Codeberg & Forgejo — browse, discover, and install apps with one click. Formerly GitHub Store.
   [Homepage](https://komistore.app/)
   [GitHub](https://github.com/komi-store/komi-store)
-- F-Droid `**(Top Pick!)**`
+- F-Droid `(Top Pick!)`
   `(For OSS!)`
   Your trusted home for Free and Open Source Mobile Apps
   F-Droid is the app distribution ecosystem for Android where your user freedom comes first. Discover our app store and explore the world of free and open source (FOSS) apps.
@@ -54,7 +54,7 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
   [APKPure](https://apkpure.com/apkpure/com.apkpure.aegon)
 - Aurora
   ...
-- (Google) Play Store `**(Top Pick!)**`
+- (Google) Play Store `(Top Pick!)`
   Google Play Store is a digital marketplace app that connects Android users with apps, games, movies, TV, and books.
   [Homepage](https://play.google.com/)
   [APKPure](https://apkpure.com/google-play-store-app/com.android.vending)
@@ -65,7 +65,7 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
   (Works not only on HUAWEI-Devices!)
   ...
   ...
-- Nethunter Store `**(Top Pick!)**`
+- Nethunter Store `(Top Pick!)` `(Expert Solution!)`
   `(For Hacking!)`
   [Homepage](https://www.)
 
@@ -350,4 +350,7 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
 - Nethunter
   (Root needed!)
   [Homepage](https://www.)
+- Nethunter Terminal
+  (Root needed!)
+  ...
 - ...
