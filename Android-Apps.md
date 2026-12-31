@@ -34,7 +34,7 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
   - [GitHub](https://github.com/samyak2403/RepoStore)
   - [IzzyOnDroid](https://apt.izzysoft.de/packages/com.samyak.repostore)
   - [F-Droid](https://f-droid.org/packages/com.samyak.repostore)
-- F-Droid `(Top Pick!)`
+- F-Droid `(Top Pick!)` `(Easiest Solution!)` `(Power-User Solution!)`
   - `(For OSS!)`
   - Your trusted home for Free and Open Source Mobile Apps
   - F-Droid is the app distribution ecosystem for Android where your user freedom comes first. Discover our app store and explore the world of free and open source (FOSS) apps.
