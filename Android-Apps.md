@@ -22,7 +22,7 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
   [GitHub](https://github.com/iamr0s/Dhizuku)
 
 ### Stores:
-- Komi Store `(Top Pick!)` `(Best Spirit!)`
+- Komi Store `(Top Pick!)` `(Best Spirit!)` `(Expert Solution!)`
   `(For GitHub-Hosted-Apps!)`
   🩵 A free, open-source app store for developers' releases on GitHub, Codeberg & Forgejo — browse, discover, and install apps with one click. Formerly GitHub Store.
   [Homepage](https://komistore.app/)
@@ -170,7 +170,7 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
 ### Medias-Tools:
 - Image Toolbox `(Power-User Solution!)`
   [GitHub](https://github.com/T8RIN/ImageToolbox)
-- FFmpeg Media Encoder
+- FFmpeg Media Encoder `(Expert Solution!)`
   [Play Store](https://play.google.com/store/apps/details/)
 
 ### Medias-Players:
@@ -202,7 +202,7 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
 - Chrome Canary
   [Homepage](https://www.)
   [Play Store](https://play.google.com/store/apps/details?id=com.chrome.canary)
-- Tor Browser
+- Tor Browser `(Expert Solution!)`
   [Homepage](https://www.)
   [Play Store](https://play.google.com/store/apps/details/)
 
@@ -261,7 +261,7 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
   ...
 
 ### Calendars:
-- Etar `(Best Spirit!)`
+- Etar `(Best Spirit!)` `(Expert Solution!)`
 - Star
 - (Google) Calendar `(Easiest Solution!)` `(Power-User Solution!)`
 
@@ -288,7 +288,7 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
   [Homepage](https://teamamaze.xyz/)
   [GitHub](https://github.com/TeamAmaze/AmazeFileManager)
   [Play Store](https://play.google.com/store/apps/details/)
-- Ghost Commander
+- Ghost Commander `(Expert Solution!)`
   [Homepage](https://sites.google.com/site/ghostcommander1/)
   [SourceForge](https://sourceforge.net/projects/ghostcommander/)
 - Total Commander `(Power-User Solution!)`
@@ -303,27 +303,27 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
   [Play Store](https://play.google.com/store/apps/details/)
 
 ### Packers:
-- 7Z `(Best Spirit!)`
+- 7Z `(Best Spirit!)` `(Expert Solution!)`
   [Play Store](https://play.google.com/store/apps/details/7Z_Zip_7Zip_Rar_File_Manager?id=com.sociosoft.unzip)
 - RAR `(Power-User Solution!)`
   [Homepage](https://www.win-rar.com/rar-for-android.html)
   [Play Store](https://play.google.com/store/apps/details/)
 
 ### Apps-Managers:
-- Buge Apps `(Best Spirit!)`
+- Buge Apps `(Best Spirit!)` `(Expert Solution!)`
   ...
 - SD Maid `(Power-User Solution!)`
   [GitHub](https://github.com/d4rken-org/sdmaid-se)
 
 ### Security:
-- AFWall+ `(Best Spirit!)`
+- AFWall+ `(Best Spirit!)` `(Expert Solution!)`
   (Root needed!)
   [GitHub](https://github.com/)
 
 ### Anti-Viruses:
-- VirusTotal `(Best Spirit!)` `(Power-User Solution!)`
+- VirusTotal `(Best Spirit!)` `(Expert Solution!)`
   [Play Store](https://play.google.com/store/apps/details/)
-- Kaspersky `(Easiest Solution!)`
+- Kaspersky `(Easiest Solution!)` `(Power-User Solution!)`
   (Try the free 'Standard Edition'!)
   [Homepage](https://www.kaspersky.de/downloads/standard)
 
@@ -341,13 +341,13 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
   [GitHub](https://github.com/)
 - Gitling `(Power-User Solution!)`
   [GitHub](https://github.com/)
-- Android Code Studio
+- Android Code Studio `(Expert Solution!)`
   https://www.
-- VSCodroid
+- VSCodroid `(Expert Solution!)`
   [GitHub](https://github.com/)
 
 ## Participate
-- I2P `(Best Spirit!)` `(Power-User Solution!)`
+- I2P `(Best Spirit!)` `(Expert Solution!)`
   [GitHub](https://github.com/)
   [Play Store](https://play.google.com/store/apps/details/)
 
@@ -355,7 +355,7 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
 - Nethunter `(Power-User Solution!)`
   (Root needed!)
   [Homepage](https://www.)
-- Nethunter Terminal `(Best Spirit!)`
+- Nethunter Terminal `(Best Spirit!)` `(Expert Solution!)`
   (Root needed!)
   ...
 - ...
