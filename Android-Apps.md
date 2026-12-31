@@ -54,7 +54,7 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
   [APKPure](https://apkpure.com/apkpure/com.apkpure.aegon)
 - Aurora
   ...
-- (Google) Play Store `(Top Pick!)`
+- (Google) Play Store `(Top Pick!)` `(Easiest Solution!)`
   Google Play Store is a digital marketplace app that connects Android users with apps, games, movies, TV, and books.
   [Homepage](https://play.google.com/)
   [APKPure](https://apkpure.com/google-play-store-app/com.android.vending)
@@ -86,7 +86,7 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
   https://www.
 - (LineageOS) ... (Launcher)
   https://www.
-- Build-in Launcher `**(Top Pick!)**`
+- Build-in Launcher `**(Top Pick!)**` `(Easiest Solution!)`
   (Your build-in launcher!)
   https://www.
 
@@ -98,14 +98,14 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
 ### Contacts:
 - (Fossify) Contacts `**(Top Pick!)**`
   [GitHub](https://github.com/)
-- (Google) Contacts `**(Top Pick!)**`
+- (Google) Contacts `**(Top Pick!)**` `(Easiest Solution!)`
   [Homepage](https://www.)
   [Play Store](https://play.google.com/store/apps/details/)
 
 ### Phones:
 - (Fossify) Phone `**(Top Pick!)**`
   [GitHub](https://github.com/)
-- (Google) Phone `**(Top Pick!)**`
+- (Google) Phone `**(Top Pick!)**` `(Easiest Solution!)`
   [Homepage](https://www.)
   [Play Store](https://play.google.com/store/apps/details/)
 
@@ -123,14 +123,14 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
 - Discord
   [Homepage](https://www.)
   [Play Store](https://play.google.com/store/apps/details/)
-- (Facebook) Messenger `**(Top Pick!)**`
+- (Facebook) Messenger `**(Top Pick!)**` `(Easiest Solution!)`
   [Homepage](https://www.)
   [Play Store](https://play.google.com/store/apps/details/)
 - Telegram `**(Top Pick!)**`
   `(Needs registration with Phone-Number!)`
   [Homepage](https://www.)
   [Play Store](https://play.google.com/store/apps/details/)
-- WhatsApp
+- WhatsApp `(Easiest Solution!)`
   `(Needs registration with Phone-Number!)`
   [Homepage](https://www.)
   [Play Store](https://play.google.com/store/apps/details/)
@@ -152,7 +152,7 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
   [GitHub](https://github.com/konkomaji/geotagcamera)
 - (LineageOS) (Aperture) Camera
   https://www.
-- (Google) Camera `**(Top Pick!)**`
+- (Google) Camera `**(Top Pick!)**` `(Easiest Solution!)`
   [Homepage](https://www.)
   [Play Store](https://play.google.com/store/apps/details/)
 
@@ -163,7 +163,7 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
   (Try the free 'Standard Edition'!)
   [Homepage](https://www.)
   [Play Store](https://play.google.com/store/apps/details/)
-- (Google) Photos `**(Top Pick!)**`
+- (Google) Photos `**(Top Pick!)**` `(Easiest Solution!)`
   [Homepage](https://www.)
   [Play Store](https://play.google.com/store/apps/details/)
 
@@ -193,7 +193,7 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
 - Firefox Nightly for Developers
   [Homepage](https://www.)
   [Play Store](https://play.google.com/store/apps/details?id=org.mozilla.fenix)
-- Chrome
+- Chrome `(Easiest Solution!)`
   [Homepage](https://www.)
   [Play Store](https://play.google.com/store/apps/details/)
 - Chrome Beta
@@ -208,7 +208,7 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
 
 ## Concerns
 ### AIs:
-- ...
+- ... `(Easiest Solution!)`
 - Claude by Anthropic
   Homepage
   [Play Store](https://play.google.com/store/apps/details?id=com.anthropic.claude)
@@ -227,11 +227,12 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
 
 ## Musics
 - ...
+- ... `(Easiest Solution!)`
 
 ## Office
 ### Calculators:
-- Buge
-- (Google)
+- Buge Calculator
+- (Google) Calculator `(Easiest Solution!)`
 
 ### Texts:
 - Xed Editor
@@ -253,12 +254,13 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
   [Play Store](https://play.google.com/store/apps/details?id=net.thunderbird.android)
 - FairEmail
   ...
-- (Google) Gmail
+- (Google) Gmail `(Easiest Solution!)`
   ...
 
 ### Calendars:
+- Etar
 - Star
-- (Google)
+- (Google) Calendar `(Easiest Solution!)`
 
 ## Storages
 - MEGA
@@ -267,7 +269,7 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
   ...
 - (Google) Drive
   ...
-- (Google) One
+- (Google) One `(Easiest Solution!)`
   ...
 
 ## Tools
@@ -293,7 +295,7 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
   ...
   [Homepage](https://teamamaze.xyz/)
   [GitHub](https://github.com/TeamAmaze/AmazeFileUtilities)
-- Files by Google
+- Files by Google `(Easiest Solution!)`
   [Homepage](https://www.)
   [Play Store](https://play.google.com/store/apps/details/)
 
@@ -318,7 +320,7 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
 ### Anti-Viruses:
 - VirusTotal
   [Play Store](https://play.google.com/store/apps/details/)
-- Kaspersky
+- Kaspersky `(Easiest Solution!)`
   (Try the free 'Standard Edition'!)
   [Homepage](https://www.kaspersky.de/downloads/standard)
 
