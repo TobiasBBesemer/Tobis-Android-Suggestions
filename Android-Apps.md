@@ -3,13 +3,13 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
 
 ## Installation
 ### Rooting & SU:
-- Magisk (Top Pick!)
+- Magisk `**(Top Pick!)**`
   (Makes Root!)
   The Magic Mask for Android
   [Homepage](https://topjohnwu.github.io/Magisk/)
   [GitHub](https://github.com/topjohnwu/Magisk)
   [Documentation](https://topjohnwu.github.io/Magisk/)
-- Shizuku
+- Shizuku `**(Top Pick!)**`
   (Shizukus Id is 2000!)
   Using system APIs directly with adb/root privileges from normal apps through a Java process started with app_process.
   [Homepage](https://shizuku.rikka.app/)
@@ -22,12 +22,12 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
   [GitHub](https://github.com/iamr0s/Dhizuku)
 
 ### Stores:
-- Komi Store (Top Pick!)
+- Komi Store `**(Top Pick!)**`
   (For GitHub-Hosted-Apps!)
   🩵 A free, open-source app store for developers' releases on GitHub, Codeberg & Forgejo — browse, discover, and install apps with one click. Formerly GitHub Store.
   [Homepage](https://komistore.app/)
   [GitHub](https://github.com/komi-store/komi-store)
-- F-Droid (Top Pick!)
+- F-Droid `**(Top Pick!)**`
   (For OSS!)
   Your trusted home for Free and Open Source Mobile Apps
   F-Droid is the app distribution ecosystem for Android where your user freedom comes first. Discover our app store and explore the world of free and open source (FOSS) apps.
@@ -54,7 +54,7 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
   [APKPure](https://apkpure.com/apkpure/com.apkpure.aegon)
 - Aurora
   ...
-- (Google) Play Store (Top Pick!)
+- (Google) Play Store `**(Top Pick!)**`
   Google Play Store is a digital marketplace app that connects Android users with apps, games, movies, TV, and books.
   [Homepage](https://play.google.com/)
   [APKPure](https://apkpure.com/google-play-store-app/com.android.vending)
@@ -65,7 +65,7 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
   (Works not only on HUAWEI-Devices!)
   ...
   ...
-- Nethunter Store (Top Pick!)
+- Nethunter Store `**(Top Pick!)**`
   (For Hacking!)
   [Homepage](https://www.)
 
@@ -77,35 +77,35 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
 
 ## Desktop
 ### Launchers:
-- (Fossify) Launcher (Top Pick!)
+- (Fossify) Launcher `**(Top Pick!)**`
   [Homepage](https://www.fossify.org/)
   [GitHub](https://github.com/)
 - Lawnchair (Launcher)
   [GitHub](https://github.com/)
-- Supernova (Top Pick!)
+- Supernova `**(Top Pick!)**`
   https://www.
 - (LineageOS) ... (Launcher)
   https://www.
-- Build-in Launcher (Top Pick!)
+- Build-in Launcher `**(Top Pick!)**`
   (Your build-in launcher!)
   https://www.
 
 ### Widgets:
-- Smartspacer (Top Pick!)
+- Smartspacer `**(Top Pick!)**`
   [GitHub](https://github.com/)
 
 ## Communication
 ### Contacts:
-- (Fossify) Contacts (Top Pick!)
+- (Fossify) Contacts `**(Top Pick!)**`
   [GitHub](https://github.com/)
-- (Google) Contacts (Top Pick!)
+- (Google) Contacts `**(Top Pick!)**`
   [Homepage](https://www.)
   [Play Store](https://play.google.com/store/apps/details/)
 
 ### Phones:
-- (Fossify) Phone (Top Pick!)
+- (Fossify) Phone `**(Top Pick!)**`
   [GitHub](https://github.com/)
-- (Google) Phone (Top Pick!)
+- (Google) Phone `**(Top Pick!)**`
   [Homepage](https://www.)
   [Play Store](https://play.google.com/store/apps/details/)
 
@@ -123,10 +123,10 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
 - Discord
   [Homepage](https://www.)
   [Play Store](https://play.google.com/store/apps/details/)
-- (Facebook) Messenger (Top Pick!)
+- (Facebook) Messenger `**(Top Pick!)**`
   [Homepage](https://www.)
   [Play Store](https://play.google.com/store/apps/details/)
-- Telegram (Top Pick!)
+- Telegram `**(Top Pick!)**`
   (Needs registration with Phone-Number!)
   [Homepage](https://www.)
   [Play Store](https://play.google.com/store/apps/details/)
@@ -141,7 +141,7 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
 ### Cameras:
 - (Fossify) Camera
   [GitHub](https://github.com/FossifyOrg/Camera)
-- Open Camera (Top Pick!)
+- Open Camera `**(Top Pick!)**`
   [Homepage](https://opencamera.org.uk/)
   [SourceForge](https://sourceforge.net/projects/opencamera/)
 - Libre Camera
@@ -152,18 +152,18 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
   [GitHub](https://github.com/konkomaji/geotagcamera)
 - (LineageOS) (Aperture) Camera
   https://www.
-- (Google) Camera (Top Pick!)
+- (Google) Camera `**(Top Pick!)**`
   [Homepage](https://www.)
   [Play Store](https://play.google.com/store/apps/details/)
 
 ### Galleries:
-- (Fossify) Gallery (Top Pick!)
+- (Fossify) Gallery `**(Top Pick!)**`
   [GitHub](https://github.com/FossifyOrg/Gallery)
 - F-Stop
   (Try the free 'Standard Edition'!)
   [Homepage](https://www.)
   [Play Store](https://play.google.com/store/apps/details/)
-- (Google) Photos (Top Pick!)
+- (Google) Photos `**(Top Pick!)**`
   [Homepage](https://www.)
   [Play Store](https://play.google.com/store/apps/details/)
 
