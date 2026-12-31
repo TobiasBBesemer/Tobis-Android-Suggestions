@@ -32,6 +32,8 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
   - Explore apps published on GitHub, view release details, and install APKs instantly — all in one place. Developed using pure Kotlin, optimized for modern Android devices.
   - [Homepage](https://repostore.in/)
   - [GitHub](https://github.com/samyak2403/RepoStore)
+  - [](https://apt.izzysoft.de/packages/com.samyak.repostore)
+  - [F-Droid]()
 - F-Droid `(Top Pick!)`
   - `(For OSS!)`
   - Your trusted home for Free and Open Source Mobile Apps
