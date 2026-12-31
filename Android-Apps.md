@@ -3,32 +3,32 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
 
 ## Installation
 ### Rooting & SU:
-- Magisk `**(Top Pick!)**`
-  (Makes Root!)
+- Magisk `(Top Pick!)`
+  `(Makes Root!)`
   The Magic Mask for Android
   [Homepage](https://topjohnwu.github.io/Magisk/)
   [GitHub](https://github.com/topjohnwu/Magisk)
   [Documentation](https://topjohnwu.github.io/Magisk/)
 - Shizuku `**(Top Pick!)**`
-  (Shizukus Id is 2000!)
+  `(Shizukus Id is 2000!)`
   Using system APIs directly with adb/root privileges from normal apps through a Java process started with app_process.
   [Homepage](https://shizuku.rikka.app/)
   [GitHub](https://github.com/RikkaApps/Shizuku)
   [Fork](https://github.com/thedjchi/Shizuku)
   [Documentation](https://shizuku.rikka.app/)
 - Dhizuku
-  (Dhizuku is Device Administrator Permission!)
+  `(Dhizuku is Device Administrator Permission!)`
   A tool that can share DeviceOwner permissions to other application.
   [GitHub](https://github.com/iamr0s/Dhizuku)
 
 ### Stores:
 - Komi Store `**(Top Pick!)**`
-  (For GitHub-Hosted-Apps!)
+  `(For GitHub-Hosted-Apps!)`
   🩵 A free, open-source app store for developers' releases on GitHub, Codeberg & Forgejo — browse, discover, and install apps with one click. Formerly GitHub Store.
   [Homepage](https://komistore.app/)
   [GitHub](https://github.com/komi-store/komi-store)
 - F-Droid `**(Top Pick!)**`
-  (For OSS!)
+  `(For OSS!)`
   Your trusted home for Free and Open Source Mobile Apps
   F-Droid is the app distribution ecosystem for Android where your user freedom comes first. Discover our app store and explore the world of free and open source (FOSS) apps.
   [Homepage](https://f-droid.org/)
@@ -66,7 +66,7 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
   ...
   ...
 - Nethunter Store `**(Top Pick!)**`
-  (For Hacking!)
+  `(For Hacking!)`
   [Homepage](https://www.)
 
 ### Installers:
@@ -127,11 +127,11 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
   [Homepage](https://www.)
   [Play Store](https://play.google.com/store/apps/details/)
 - Telegram `**(Top Pick!)**`
-  (Needs registration with Phone-Number!)
+  `(Needs registration with Phone-Number!)`
   [Homepage](https://www.)
   [Play Store](https://play.google.com/store/apps/details/)
 - WhatsApp
-  (Needs registration with Phone-Number!)
+  `(Needs registration with Phone-Number!)`
   [Homepage](https://www.)
   [Play Store](https://play.google.com/store/apps/details/)
 - ...
