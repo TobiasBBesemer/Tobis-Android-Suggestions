@@ -35,6 +35,9 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
   Get Android app updates straight from the source.
   [Homepage](https://obtainium.imranr.dev/)
   [GitHub](https://github.com/ImranR98/Obtainium)
+- ...
+  https://appteka.store/
+  ...
 - F-Droid
   (For OSS!)
   Your trusted home for Free and Open Source Mobile Apps
