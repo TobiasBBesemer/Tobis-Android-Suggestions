@@ -27,27 +27,30 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
   🩵 A free, open-source app store for developers' releases on GitHub, Codeberg & Forgejo — browse, discover, and install apps with one click. Formerly GitHub Store.
   [Homepage](https://komistore.app/)
   [GitHub](https://github.com/komi-store/komi-store)
-- ObtainX
-  Get updates — for both Play-Store and non-Play-Store apps — straight from the source. You can track releases from GitHub, GitLab, F-Droid, APKMirror, APKPure, and more, giving you full control over how updates are discovered, downloaded, and installed.
-  [Homepage](https://bikram-agarwal.github.io/)
-  [GitHub](https://github.com/bikram-agarwal/ObtainX)
-- Obtainium
-  Get Android app updates straight from the source.
-  [Homepage](https://obtainium.imranr.dev/)
-  [GitHub](https://github.com/ImranR98/Obtainium)
-- ...
-  https://appteka.store/
-  ...
 - F-Droid
   (For OSS!)
   Your trusted home for Free and Open Source Mobile Apps
   F-Droid is the app distribution ecosystem for Android where your user freedom comes first. Discover our app store and explore the world of free and open source (FOSS) apps.
   [Homepage](https://f-droid.org/)
   [GitHub](https://github.com/f-droid/fdroidclient)
+- Obtainium
+  Get Android app updates straight from the source.
+  [Homepage](https://obtainium.imranr.dev/)
+  [GitHub](https://github.com/ImranR98/Obtainium)
+- ObtainX
+  Get updates — for both Play-Store and non-Play-Store apps — straight from the source. You can track releases from GitHub, GitLab, F-Droid, APKMirror, APKPure, and more, giving you full control over how updates are discovered, downloaded, and installed.
+  [Homepage](https://bikram-agarwal.github.io/)
+  [GitHub](https://github.com/bikram-agarwal/ObtainX)
+- ...
+  Search hundreds of thousands of free apps and games — direct downloads, published by an open community.
+  https://appteka.store/
+  ...
 - APKPure
   APKPure is an Android app store that helps you discover, download, and update apps and games worldwide.
   [Homepage](https://www.APKPure.com)
   [APKPure](https://apkpure.com/apkpure/com.apkpure.aegon)
+- Aurora
+  ...
 - (Google) Play Store
   Google Play Store is a digital marketplace app that connects Android users with apps, games, movies, TV, and books.
   [Homepage](https://play.google.com/)
