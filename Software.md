@@ -2,15 +2,17 @@
 Software is sorted in the order you should try/install them. (More or less by the Spirit and the Skills you need.) 🙂
 
 ## OSes:
-### Firmware (ROMs):
-- Manufacturer ROM
-  - Samsung ROM
-    - [Download](https://www.sammobile.com/firmwares/)
-  - Nothing ROM
-    - [Download](https://nothingarchive.tech/docs/firmware)
-- Manufacturer ROM Rooting (How-to)
-  - Samsung & Nothing
-    - [Documentation](https://topjohnwu.github.io/Magisk/install.html)
+### Firmware (ROMs) Manufacturer ROM
+- Samsung ROM
+  - [Download](https://www.sammobile.com/firmwares/)
+- Nothing ROM
+  - [Download](https://nothingarchive.tech/docs/firmware)
+
+### Firmware (ROMs) Manufacturer ROM Rooting (How-to)
+- Samsung & Nothing
+  - [Documentation](https://topjohnwu.github.io/Magisk/install.html)
+
+### Firmware (ROMs) OSS
 - GrapheneOS
   - [Homepage](https://grapheneos.org/)
   - [GitHub](https://github.com/GrapheneOS)
@@ -20,8 +22,7 @@ Software is sorted in the order you should try/install them. (More or less by th
 - UBPorts
   - [Homepage](https://ubports.com/)
 
-## PC Tools for Rooting:
-### Linux, Mac, Windows:
+## PC Tools for Rooting: (Linux, Mac, Windows)
 - Google USB Driver for Windows
   - [Homepage](https://developer.android.com/studio/run/win-usb)
 - SDK Platform-Tools
@@ -31,7 +32,7 @@ Software is sorted in the order you should try/install them. (More or less by th
 - Odin for Windows
   - [Homepage](https://odindownload.com/)
 
-## Apps download Pages:
+## Apps Download Pages:
 - LineageOS Apps
   - [Homepage](https://www.sebaubuntu.dev/lineageapps.html)
 - APKPure
