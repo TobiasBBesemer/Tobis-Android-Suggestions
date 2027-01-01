@@ -178,98 +178,109 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
 
 ### Medias-Tools:
 - Image Toolbox `(Power-User Solution!)`
-  [GitHub](https://github.com/T8RIN/ImageToolbox)
+  - [GitHub](https://github.com/T8RIN/ImageToolbox)
 - FFmpeg Media Encoder `(Expert Solution!)`
-  [Play Store](https://play.google.com/store/apps/details/)
+  - [Play Store](https://play.google.com/store/apps/details/)
 - TubeMate `(Top Pick!)` `(Power-User Solution!)`
-  ...
+  - ...
 
 ### Medias-Players:
 - foobar2000 `(Best Spirit!)` `(Power-User Solution!)`
-  ...
+  - ...
 - VLC
-  ...
+  - ...
 - ...
+  - ...
 
 ## WWW
 ### Browsers:
 - Fennec `(Best Spirit!)`
-  https://www.
+  - https://www.
 - Firefox
-  [Homepage](https://www.)
-  [Play Store](https://play.google.com/store/apps/details/)
+  - [Homepage](https://www.)
+  - [Play Store](https://play.google.com/store/apps/details/)
 - Firefox Beta
-  [Homepage](https://www.)
-  [Play Store](https://play.google.com/store/apps/details/)
+  - [Homepage](https://www.)
+  - [Play Store](https://play.google.com/store/apps/details/)
 - Firefox Nightly for Developers `(Power-User Solution!)`
-  [Homepage](https://www.)
-  [Play Store](https://play.google.com/store/apps/details?id=org.mozilla.fenix)
+  - [Homepage](https://www.)
+  - [Play Store](https://play.google.com/store/apps/details?id=org.mozilla.fenix)
 - Chrome `(Easiest Solution!)`
-  [Homepage](https://www.)
-  [Play Store](https://play.google.com/store/apps/details/)
+  - [Homepage](https://www.)
+  - [Play Store](https://play.google.com/store/apps/details/)
 - Chrome Beta
-  [Homepage](https://www.)
-  [Play Store](https://play.google.com/store/apps/details/)
+  - [Homepage](https://www.)
+  - [Play Store](https://play.google.com/store/apps/details/)
 - Chrome Canary
-  [Homepage](https://www.)
-  [Play Store](https://play.google.com/store/apps/details?id=com.chrome.canary)
+  - [Homepage](https://www.)
+  - [Play Store](https://play.google.com/store/apps/details?id=com.chrome.canary)
 - Tor Browser `(Expert Solution!)`
-  [Homepage](https://www.)
-  [Play Store](https://play.google.com/store/apps/details/)
+  - [Homepage](https://www.)
+  - [Play Store](https://play.google.com/store/apps/details/)
 
 ## Concerns
 ### AIs:
 - ... `(Easiest Solution!)`
+  - ...
 - ... `(Power-User Solution!)`
+  - ...
 - Claude by Anthropic
-  Homepage
-  [Play Store](https://play.google.com/store/apps/details?id=com.anthropic.claude)
+  - Homepage
+  - [Play Store](https://play.google.com/store/apps/details?id=com.anthropic.claude)
 - ...
-  https://www.
+  - https://www.
 
 ## Google
 - ...
+  - ...
 
 ## Meta
 - ... `(Power-User Solution!)`
+  - ...
 - ... `(Power-User Solution!)`
+  - ...
 - ...
+  - ...
 
 ## Socials
 - Reddit `(Best Spirit!)` `(Power-User Solution!)`
-  ...
+  - ...
 
 ## Musics
 - ... `(Best Spirit!)`
+  - ...
 - ... `(Easiest Solution!)` `(Power-User Solution!)`
+  - ...
 
 ## Office
 ### Calculators:
 - Buge Calculator `(Best Spirit!)` `(Power-User Solution!)`
+  - ...
 - (Google) Calculator `(Easiest Solution!)`
+  - ...
 
 ### Texts:
 - Xed Editor `(Power-User Solution!)`
-  [GitHub](https://github.com/Xed-Editor/Xed-Editor)
+  - [GitHub](https://github.com/Xed-Editor/Xed-Editor)
 
 ### E-Mails:
 - K-9 Mail `(Best Spirit!)`
-  K-9 Mail is a free, customizable email app that brings all your accounts together in one inbox.
-  [Homepage](https://k9mail.app/)
-  [GitHub](https://github.com/k9mail)
-  [F-Droid](https://f-droid.org/packages/com.fsck.k9/)
-  [Play Store](https://play.google.com/store/apps/details?id=com.fsck.k9)
+  - K-9 Mail is a free, customizable email app that brings all your accounts together in one inbox.
+  - [Homepage](https://k9mail.app/)
+  - [GitHub](https://github.com/k9mail)
+  - [F-Droid](https://f-droid.org/packages/com.fsck.k9/)
+  - [Play Store](https://play.google.com/store/apps/details?id=com.fsck.k9)
 - Thunderbird
-  Free Your Inbox
-  Meet the leading open-source email app for Android. Enjoy complete freedom anywhere you take your smartphone.
-  [Homepage](https://thunderbird.net/mobile)
-  [GitHub](https://github.com/thunderbird/thunderbird-android)
-  [F-Droid](https://f-droid.org/packages/net.thunderbird.android)
-  [Play Store](https://play.google.com/store/apps/details?id=net.thunderbird.android)
+  - Free Your Inbox
+  - Meet the leading open-source email app for Android. Enjoy complete freedom anywhere you take your smartphone.
+  - [Homepage](https://thunderbird.net/mobile)
+  - [GitHub](https://github.com/thunderbird/thunderbird-android)
+  - [F-Droid](https://f-droid.org/packages/net.thunderbird.android)
+  - [Play Store](https://play.google.com/store/apps/details?id=net.thunderbird.android)
 - FairEmail
-  ...
+  - ...
 - (Google) Gmail `(Easiest Solution!)` `(Power-User Solution!)`
-  ...
+  - ...
 
 ### Calendars:
 - Etar `(Best Spirit!)` `(Expert Solution!)`
