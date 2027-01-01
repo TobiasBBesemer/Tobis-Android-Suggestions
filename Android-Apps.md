@@ -80,101 +80,101 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
 
 ### Installers:
 - InstallerX Revived `(Power-User Solution!)`
-  [GitHub](https://github.com/wxxsfxyzm/InstallerX-Revived)
+  - [GitHub](https://github.com/wxxsfxyzm/InstallerX-Revived)
 - APKMirror Installer (beta)
-  [Homepage](https://www.apkmirror.com/apk/apkmirror/apkmirror-installer-official/)
+  - [Homepage](https://www.apkmirror.com/apk/apkmirror/apkmirror-installer-official/)
 
 ## Desktop
 ### Launchers:
 - (Fossify) Launcher `**(Top Pick!)**` `(Best Spirit!)`
-  [Homepage](https://www.fossify.org/)
-  [GitHub](https://github.com/)
+  - [Homepage](https://www.fossify.org/)
+  - [GitHub](https://github.com/)
 - Lawnchair (Launcher)
-  [GitHub](https://github.com/)
+  - [GitHub](https://github.com/)
 - Supernova `**(Top Pick!)**` `(Power-User Solution!)`
-  https://www.
+  - https://www.
 - (LineageOS) ... (Launcher)
-  https://www.
+  - https://www.
 - Build-in Launcher `**(Top Pick!)**` `(Easiest Solution!)`
-  (Your build-in launcher!)
-  https://www.
+  - (Your build-in launcher!)
+  - https://www.
 
 ### Widgets:
 - Smartspacer `**(Top Pick!)**` `(Power-User Solution!)`
-  [GitHub](https://github.com/)
+  - [GitHub](https://github.com/)
 
 ## Communication
 ### Contacts:
 - (Fossify) Contacts `**(Top Pick!)**` `(Best Spirit!)`
-  [GitHub](https://github.com/)
+  - [GitHub](https://github.com/)
 - (Google) Contacts `**(Top Pick!)**` `(Easiest Solution!)` `(Power-User Solution!)`
-  [Homepage](https://www.)
-  [Play Store](https://play.google.com/store/apps/details/)
+  - [Homepage](https://www.)
+  - [Play Store](https://play.google.com/store/apps/details/)
 
 ### Phones:
 - (Fossify) Phone `**(Top Pick!)**` `(Best Spirit!)`
-  [GitHub](https://github.com/)
+  - [GitHub](https://github.com/)
 - (Google) Phone `**(Top Pick!)**` `(Easiest Solution!)` `(Power-User Solution!)`
-  [Homepage](https://www.)
-  [Play Store](https://play.google.com/store/apps/details/)
+  - [Homepage](https://www.)
+  - [Play Store](https://play.google.com/store/apps/details/)
 
 ### VoiceBoxes:
 - ...
-  https://www.
+  - https://www.
 
 ### Messengers:
 - quik
-  (SMS/MMS)
-  [GitHub](https://github.com/quik-sms/quik)
+  - (SMS/MMS)
+  - [GitHub](https://github.com/quik-sms/quik)
 - Texto
-  (SMS/MMS)
-  [GitHub](https://github.com/Addymore/Texto)
+  - (SMS/MMS)
+  - [GitHub](https://github.com/Addymore/Texto)
 - Discord
-  [Homepage](https://www.)
-  [Play Store](https://play.google.com/store/apps/details/)
+  - [Homepage](https://www.)
+  - [Play Store](https://play.google.com/store/apps/details/)
 - (Facebook) Messenger `**(Top Pick!)**` `(Easiest Solution!)` `(Power-User Solution!)`
-  [Homepage](https://www.)
-  [Play Store](https://play.google.com/store/apps/details/)
+  - [Homepage](https://www.)
+  - [Play Store](https://play.google.com/store/apps/details/)
 - Telegram `**(Top Pick!)**` `(Best Spirit!)` `(Power-User Solution!)`
-  `(Needs registration with Phone-Number!)`
-  [Homepage](https://www.)
-  [Play Store](https://play.google.com/store/apps/details/)
+  - `(Needs registration with Phone-Number!)`
+  - [Homepage](https://www.)
+  - [Play Store](https://play.google.com/store/apps/details/)
 - WhatsApp `(Easiest Solution!)`
-  `(Needs registration with Phone-Number!)`
-  [Homepage](https://www.)
-  [Play Store](https://play.google.com/store/apps/details/)
+  - `(Needs registration with Phone-Number!)`
+  - [Homepage](https://www.)
+  - [Play Store](https://play.google.com/store/apps/details/)
 - ...
-  https://www.
+  - https://www.
 
 ## Medias
 ### Cameras:
 - (Fossify) Camera
-  [GitHub](https://github.com/FossifyOrg/Camera)
+  - [GitHub](https://github.com/FossifyOrg/Camera)
 - Open Camera `**(Top Pick!)**` `(Best Spirit!)`
-  [Homepage](https://opencamera.org.uk/)
-  [SourceForge](https://sourceforge.net/projects/opencamera/)
+  - [Homepage](https://opencamera.org.uk/)
+  - [SourceForge](https://sourceforge.net/projects/opencamera/)
 - Libre Camera
-  https://www.
+  - https://www.
 - ...
-  https://www.
+  - https://www.
 - GeoTag Camera
-  [GitHub](https://github.com/konkomaji/geotagcamera)
+  - [GitHub](https://github.com/konkomaji/geotagcamera)
 - (LineageOS) (Aperture) Camera
-  https://www.
+  - https://www.
 - (Google) Camera `**(Top Pick!)**` `(Easiest Solution!)` `(Power-User Solution!)`
-  [Homepage](https://www.)
-  [Play Store](https://play.google.com/store/apps/details/)
+  - [Homepage](https://www.)
+  - [Play Store](https://play.google.com/store/apps/details/)
 
 ### Galleries:
 - (Fossify) Gallery `**(Top Pick!)**` `(Best Spirit!)`
-  [GitHub](https://github.com/FossifyOrg/Gallery)
+  - [GitHub](https://github.com/FossifyOrg/Gallery)
 - F-Stop `(Power-User Solution!)`
-  (Try the free 'Standard Edition'!)
-  [Homepage](https://www.)
-  [Play Store](https://play.google.com/store/apps/details/)
+  - (Try the free 'Standard Edition'!)
+  - [Homepage](https://www.)
+  - [Play Store](https://play.google.com/store/apps/details/)
 - (Google) Photos `(Top Pick!)` `(Easiest Solution!)`
-  [Homepage](https://www.)
-  [Play Store](https://play.google.com/store/apps/details/)
+  - [Homepage](https://www.)
+  - [Play Store](https://play.google.com/store/apps/details/)
 
 ### Medias-Tools:
 - Image Toolbox `(Power-User Solution!)`
