@@ -284,100 +284,105 @@ Android-Apps are sorted in the order you should try/install them. (More or less 
 
 ### Calendars:
 - Etar `(Best Spirit!)` `(Expert Solution!)`
+  - ...
 - Star
+  - ...
 - (Google) Calendar `(Easiest Solution!)` `(Power-User Solution!)`
+  - ...
 
 ## Storages
 - MEGA `(Best Spirit!)` `(Power-User Solution!)`
-  ...
+  - ...
 - Dropbox
-  ...
+  - ...
 - (Google) Drive
-  ...
+  - ...
 - (Google) One `(Easiest Solution!)`
-  ...
+  - ...
 
 ## Tools
 ### Files-Managers:
 - (Fossify) Files
-  [GitHub](https://github.com/)
+  - [GitHub](https://github.com/)
 - Material Files
-  [GitHub](https://github.com/zhanghai/MaterialFiles)
+  - [GitHub](https://github.com/zhanghai/MaterialFiles)
 - Buge Files `(Best Spirit!)`
-  [Homepage](https://bugestudio.website/files/)
-  [GitHub](https://github.com/BugeStudioTeam/Buge-Files)
+  - [Homepage](https://bugestudio.website/files/)
+  - [GitHub](https://github.com/BugeStudioTeam/Buge-Files)
 - Amaze
-  [Homepage](https://teamamaze.xyz/)
-  [GitHub](https://github.com/TeamAmaze/AmazeFileManager)
-  [Play Store](https://play.google.com/store/apps/details/)
+  - [Homepage](https://teamamaze.xyz/)
+  - [GitHub](https://github.com/TeamAmaze/AmazeFileManager)
+  - [Play Store](https://play.google.com/store/apps/details/)
 - Ghost Commander `(Expert Solution!)`
-  [Homepage](https://sites.google.com/site/ghostcommander1/)
-  [SourceForge](https://sourceforge.net/projects/ghostcommander/)
+  - [Homepage](https://sites.google.com/site/ghostcommander1/)
+  - [SourceForge](https://sourceforge.net/projects/ghostcommander/)
 - Total Commander `(Power-User Solution!)`
-  [Homepage](https://www.ghisler.com/android.htm)
-  [Play Store](https://play.google.com/store/apps/details?id=com.ghisler.android.TotalCommander)
+  - [Homepage](https://www.ghisler.com/android.htm)
+  - [Play Store](https://play.google.com/store/apps/details?id=com.ghisler.android.TotalCommander)
 - Amaze (File) Utilities
-  ...
-  [Homepage](https://teamamaze.xyz/)
-  [GitHub](https://github.com/TeamAmaze/AmazeFileUtilities)
+  - ...
+  - [Homepage](https://teamamaze.xyz/)
+  - [GitHub](https://github.com/TeamAmaze/AmazeFileUtilities)
 - Files by Google `(Easiest Solution!)`
-  [Homepage](https://www.)
-  [Play Store](https://play.google.com/store/apps/details/)
+  - [Homepage](https://www.)
+  - [Play Store](https://play.google.com/store/apps/details/)
 
 ### Packers:
 - 7Z `(Best Spirit!)` `(Expert Solution!)`
-  [Play Store](https://play.google.com/store/apps/details/7Z_Zip_7Zip_Rar_File_Manager?id=com.sociosoft.unzip)
+  - [Play Store](https://play.google.com/store/apps/details/7Z_Zip_7Zip_Rar_File_Manager?id=com.sociosoft.unzip)
 - RAR `(Power-User Solution!)`
-  [Homepage](https://www.win-rar.com/rar-for-android.html)
-  [Play Store](https://play.google.com/store/apps/details/)
+  - [Homepage](https://www.win-rar.com/rar-for-android.html)
+  - [Play Store](https://play.google.com/store/apps/details/)
 
 ### Apps-Managers:
 - Buge Apps `(Best Spirit!)` `(Expert Solution!)`
-  ...
+  - ...
 - SD Maid `(Power-User Solution!)`
-  [GitHub](https://github.com/d4rken-org/sdmaid-se)
+  - [GitHub](https://github.com/d4rken-org/sdmaid-se)
 
 ### Security:
 - AFWall+ `(Best Spirit!)` `(Expert Solution!)`
-  (Root needed!)
-  [GitHub](https://github.com/)
+  - (Root needed!)
+  - [GitHub](https://github.com/)
 
 ### Anti-Viruses:
 - VirusTotal `(Best Spirit!)` `(Expert Solution!)`
-  [Play Store](https://play.google.com/store/apps/details/)
+  - [Play Store](https://play.google.com/store/apps/details/)
 - Kaspersky `(Easiest Solution!)` `(Power-User Solution!)`
-  (Try the free 'Standard Edition'!)
-  [Homepage](https://www.kaspersky.de/downloads/standard)
+  - (Try the free 'Standard Edition'!)
+  - [Homepage](https://www.kaspersky.de/downloads/standard)
 
 ### Backups:
 - Neo `(Best Spirit!)` `(Power-User Solution!)`
-  https://www.
+  - https://www.
 - ...
-  [Play Store](https://play.google.com/store/apps/details/)
+  - [Play Store](https://play.google.com/store/apps/details/)
 
 ## Development
 - GitHub (Mobile) `(Best Spirit!)` `(Power-User Solution!)`
-  [Homepage](https://www.)
-  [Play Store](https://play.google.com/store/apps/details/)
+  - [Homepage](https://www.)
+  - [Play Store](https://play.google.com/store/apps/details/)
 - GSYGithubApp
-  [GitHub](https://github.com/)
+  - [GitHub](https://github.com/)
 - Gitling `(Power-User Solution!)`
-  [GitHub](https://github.com/)
+  - [GitHub](https://github.com/)
 - Android Code Studio `(Expert Solution!)`
-  https://www.
+  - https://www.
 - VSCodroid `(Expert Solution!)`
-  [GitHub](https://github.com/)
+  - [GitHub](https://github.com/)
 
 ## Participate
 - I2P `(Best Spirit!)` `(Expert Solution!)`
-  [GitHub](https://github.com/)
-  [Play Store](https://play.google.com/store/apps/details/)
+  - [GitHub](https://github.com/)
+  - [Play Store](https://play.google.com/store/apps/details/)
 
 ## Hacking
 - Nethunter `(Power-User Solution!)`
-  (Root needed!)
-  [Homepage](https://www.)
+  - (Root needed!)
+  - [Homepage](https://www.)
 - Nethunter Terminal `(Best Spirit!)` `(Expert Solution!)`
-  (Root needed!)
-  ...
+  - (Root needed!)
+  - ...
 - ...
+  - ...
+
